@@ -2,6 +2,77 @@
 
 # Changelog
 
+## 22 November 2026 — server and client update
+
+Run the launcher to get the update.
+
+**Item descriptions completed.**
+Some item descriptions stopped in the middle of a word or a sentence: some Talic crystals, the Christmas Star weapons, several rings, necklaces, upgraders and weapons. They are now complete, and several descriptions that described the wrong thing have been corrected. Some rings and necklaces now also say which items they form a set with. Thanks to the players who reported it!
+
+**Prototype Mask Recipe names.**
+The Force Type and Launcher Type Prototype Mask Recipes now show their race in their name, like the other mask recipes.
+
+**Bounty Hunt poster.**
+Bounty Hunt targets now show a bounty poster above their head, and the "!" above hunted monsters is bigger and easier to see.
+
+**Refused votes explained.**
+When a vote is not rewarded, the game now tells you why and when you can vote again, and the vote page shows it as not rewarded.
+
+**Protect Stone.**
+The Protect Stone now also protects the Scream Mask and Horse Head helmets [Rare D].
+
+**Faster loading.**
+Characters now load faster.
+
+**Translations.**
+The Russian and Portuguese translations have been improved.
+
+**Presence check.**
+The countdown shown during a presence check is now correct, and moving with W/A/S/D during a check no longer counts as a wrong key.
+
+**Level gifts.**
+Level gifts are now given once per account.
+
+**Race balance bonus.**
+The race balance bonus now only counts active players.
+
+**Chip War guardians.**
+Following a player report, the Chip War guardians have been adjusted.
+
+## 21 November 2026 — server and client update
+
+Run the launcher to get the update.
+
+**Smoother server.**
+We found the main cause of the short server freezes and reduced it. More improvements will follow.
+
+**Chip War: Defend button.**
+The Defend button of the Chip War window did nothing. It now works, and does the same as the defend command when your stone is under attack.
+
+**Protect Stone description.**
+The Protect Stone description only said that it protects from a failed enchant. It now explains clearly which items it protects and when it is used up.
+
+**Presence check easier to read.**
+The letter shown in the presence check picture could be squashed and hard to read. It is now drawn clearly.
+
+**Chat channels visible by default.**
+Some chat messages could stay hidden because several boxes of the Chat Settings window were unchecked. They are now all checked by default, unless you have already changed them yourself.
+
+**English game interface.**
+English players could get the old game interface when the launcher picked the Philippines region. English now always uses the European version, with our updated interface.
+
+**Translations.**
+The Russian and Portuguese translations have been improved.
+
+**Daily Gazette on Discord.**
+Every morning at 9:00 (server time), the Gazette posts yesterday's highlights on our Discord: Chip War results, PvP, bosses, levels and newcomers.
+
+**Bounty Hunt.**
+Every evening at 18:00 (server time), the most dangerous PvP fighter of each race becomes the Bounty Hunt target for one hour, and everyone is told where they were last seen. Defeat a target of another race to claim a PvP cash bounty; a target who survives the hour is rewarded too. There is no Bounty Hunt during Chip War.
+
+**Anti-cheat.**
+Protection against cheating has been strengthened.
+
 ## 20 November 2026 (evening) — server and client update
 
 Run the launcher to get the update.

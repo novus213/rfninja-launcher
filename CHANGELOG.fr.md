@@ -2,6 +2,77 @@
 
 # Journal des modifications
 
+## 22 novembre 2026 — mise à jour du serveur et du client
+
+Lancez le launcher pour récupérer la mise à jour.
+
+**Descriptions d'objets complétées.**
+Certaines descriptions d'objets s'arrêtaient au milieu d'un mot ou d'une phrase : des cristaux Talic, les armes Christmas Star, plusieurs anneaux, colliers, améliorateurs et armes. Elles sont maintenant complètes, et plusieurs descriptions qui décrivaient autre chose que l'objet ont été corrigées. Certains anneaux et colliers indiquent aussi maintenant avec quels objets ils forment une panoplie. Merci aux joueurs qui l'ont signalé !
+
+**Noms des recettes de Prototype Mask.**
+Les recettes de Prototype Mask de type Force et Launcher affichent maintenant leur race dans leur nom, comme les autres recettes de masque.
+
+**Affiche de Bounty Hunt.**
+Les cibles de la Bounty Hunt affichent maintenant une affiche de prime au-dessus de leur tête, et le « ! » au-dessus des monstres traqués est plus grand et plus visible.
+
+**Votes refusés expliqués.**
+Quand un vote n'est pas récompensé, le jeu vous dit maintenant pourquoi et quand vous pourrez voter à nouveau, et la page de vote l'indique comme non récompensé.
+
+**Protect Stone.**
+La Protect Stone protège maintenant aussi les casques Scream Mask et Horse Head [Rare D].
+
+**Chargement plus rapide.**
+Les personnages se chargent maintenant plus vite.
+
+**Traductions.**
+Les traductions russe et portugaise ont été améliorées.
+
+**Défi de présence.**
+Le compte à rebours affiché pendant un défi de présence est maintenant juste, et se déplacer avec W/A/S/D pendant un défi ne compte plus comme une mauvaise touche.
+
+**Cadeaux de niveau.**
+Les cadeaux de niveau sont maintenant donnés une seule fois par compte.
+
+**Bonus d'équilibre des races.**
+Le bonus d'équilibre des races ne compte plus que les joueurs actifs.
+
+**Gardiens de la Chip War.**
+À la suite du signalement d'un joueur, les gardiens de la Chip War ont été ajustés.
+
+## 21 novembre 2026 — mise à jour du serveur et du client
+
+Lancez le launcher pour récupérer la mise à jour.
+
+**Un serveur plus fluide.**
+Nous avons trouvé la cause principale des courts gels du serveur et nous l'avons réduite. D'autres améliorations suivront.
+
+**Chip War : bouton Defend.**
+Le bouton Defend de la fenêtre de Chip War ne faisait rien. Il fonctionne maintenant, et fait la même chose que la commande de défense quand votre pierre est attaquée.
+
+**Description de la Protect Stone.**
+La description de la Protect Stone disait seulement qu'elle protège d'un enchantement raté. Elle explique maintenant clairement quels objets elle protège et quand elle est consommée.
+
+**Défi de présence plus lisible.**
+La lettre affichée dans l'image du défi de présence pouvait être écrasée et difficile à lire. Elle est maintenant dessinée nettement.
+
+**Canaux du chat visibles par défaut.**
+Certains messages du chat pouvaient rester cachés parce que plusieurs cases de la fenêtre Chat Settings étaient décochées. Elles sont maintenant toutes cochées par défaut, sauf si vous les avez déjà réglées vous-même.
+
+**Interface du jeu en anglais.**
+Les joueurs anglophones pouvaient retrouver l'ancienne interface du jeu quand le launcher choisissait la région Philippines. L'anglais utilise maintenant toujours la version européenne, avec notre interface mise à jour.
+
+**Traductions.**
+Les traductions russe et portugaise ont été améliorées.
+
+**Gazette quotidienne sur Discord.**
+Chaque matin à 9:00 (heure du serveur), la Gazette publie sur notre Discord les temps forts de la veille : résultats de la Chip War, PvP, boss, niveaux et nouveaux venus.
+
+**Bounty Hunt.**
+Chaque soir à 18:00 (heure du serveur), le combattant PvP le plus dangereux de chaque race devient la cible de la Bounty Hunt pendant une heure, et tout le monde apprend où il a été vu pour la dernière fois. Battez une cible d'une autre race pour remporter une prime en PvP cash ; une cible qui survit à l'heure est récompensée elle aussi. Pas de Bounty Hunt pendant la Chip War.
+
+**Anti-triche.**
+La protection contre la triche a été renforcée.
+
 ## 20 novembre 2026 (soir) — mise à jour du serveur et du client
 
 Lancez le launcher pour récupérer la mise à jour.

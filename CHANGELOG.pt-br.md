@@ -2,6 +2,77 @@
 
 # Registro de alterações
 
+## 22 de novembro de 2026 — atualização do servidor e do cliente
+
+Abra o launcher para receber a atualização.
+
+**Descrições de itens completadas.**
+Algumas descrições de itens paravam no meio de uma palavra ou de uma frase: alguns cristais Talic, as armas Christmas Star, vários anéis, colares, aprimoradores e armas. Agora elas estão completas, e várias descrições que descreviam outra coisa foram corrigidas. Alguns anéis e colares agora também dizem com quais itens formam um conjunto. Obrigado aos jogadores que nos avisaram!
+
+**Nomes das receitas de Prototype Mask.**
+As receitas de Prototype Mask do tipo Force e Launcher agora mostram a sua raça no nome, como as outras receitas de máscara.
+
+**Cartaz de Bounty Hunt.**
+Os alvos da Bounty Hunt agora mostram um cartaz de recompensa acima da cabeça, e o "!" acima dos monstros caçados está maior e mais fácil de ver.
+
+**Votos recusados explicados.**
+Quando um voto não é recompensado, o jogo agora diz o motivo e quando você pode votar de novo, e a página de votação o mostra como não recompensado.
+
+**Protect Stone.**
+A Protect Stone agora também protege os capacetes Scream Mask e Horse Head [Rare D].
+
+**Carregamento mais rápido.**
+Os personagens agora carregam mais rápido.
+
+**Traduções.**
+As traduções em russo e em português foram melhoradas.
+
+**Verificação de presença.**
+A contagem regressiva mostrada durante uma verificação de presença agora está correta, e andar com W/A/S/D durante uma verificação não conta mais como tecla errada.
+
+**Presentes de nível.**
+Os presentes de nível agora são dados uma única vez por conta.
+
+**Bônus de equilíbrio das raças.**
+O bônus de equilíbrio das raças agora conta apenas os jogadores ativos.
+
+**Guardiões da Chip War.**
+Após o aviso de um jogador, os guardiões da Chip War foram ajustados.
+
+## 21 de novembro de 2026 — atualização do servidor e do cliente
+
+Abra o launcher para receber a atualização.
+
+**Servidor mais fluido.**
+Encontramos a principal causa dos pequenos travamentos do servidor e a reduzimos. Outras melhorias virão.
+
+**Chip War: botão Defend.**
+O botão Defend da janela da Chip War não fazia nada. Agora ele funciona e faz o mesmo que o comando de defesa quando a sua pedra está sendo atacada.
+
+**Descrição da Protect Stone.**
+A descrição da Protect Stone dizia apenas que ela protege contra um encantamento que falha. Agora ela explica claramente quais itens protege e quando é consumida.
+
+**Verificação de presença mais legível.**
+A letra mostrada na imagem da verificação de presença podia ficar achatada e difícil de ler. Agora ela é desenhada com nitidez.
+
+**Canais do chat visíveis por padrão.**
+Algumas mensagens do chat podiam ficar escondidas porque várias caixas da janela Chat Settings estavam desmarcadas. Agora todas vêm marcadas por padrão, a menos que você já as tenha ajustado.
+
+**Interface do jogo em inglês.**
+Jogadores em inglês podiam receber a interface antiga do jogo quando o launcher escolhia a região Philippines. O inglês agora usa sempre a versão europeia, com a nossa interface atualizada.
+
+**Traduções.**
+As traduções em russo e em português foram melhoradas.
+
+**Gazeta diária no Discord.**
+Toda manhã às 9:00 (horário do servidor), a Gazeta publica no nosso Discord os destaques do dia anterior: resultados da Chip War, PvP, chefes, níveis e novatos.
+
+**Bounty Hunt.**
+Toda noite às 18:00 (horário do servidor), o lutador PvP mais perigoso de cada raça se torna o alvo da Bounty Hunt por uma hora, e todos ficam sabendo onde ele foi visto pela última vez. Derrote um alvo de outra raça para receber uma recompensa em PvP cash; um alvo que sobrevive à hora também é recompensado. Não há Bounty Hunt durante a Chip War.
+
+**Anti-cheat.**
+A proteção contra trapaças foi reforçada.
+
 ## 20 de novembro de 2026 (noite) — atualização do servidor e do cliente
 
 Abra o launcher para receber a atualização.
