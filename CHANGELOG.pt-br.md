@@ -2,6 +2,46 @@
 
 # Registro de alterações
 
+## 28 de novembro de 2026 — atualização do servidor e do cliente
+
+Abra o launcher para receber a atualização.
+
+**Guildas reformuladas.**
+As guildas agora têm um Guild Hall: uma única janela para tudo o que a sua guilda faz junta. Abra-a no Guild Steward da sala da sua guilda, ou com %guildhall. Ela traz os níveis de guilda, a Guild Blessing, as missões diárias da guilda e o Guild Merit, uma masmorra de guilda semanal com chefes e mapas próprios, uma oficina para conjuntos de armadura e capas de guilda, um cofre compartilhado e uma aba Guide que explica cada regra. Membros da mesma guilda também podem formar grupo com uma diferença de nível maior.
+
+**Horários dos chefes no jogo.**
+Digite %boss para ver quando os chefes reaparecem em cada mapa, ou %boss here para o mapa onde você está.
+
+**Geradores.**
+Os geradores agora podem ser comprados em pilha no mercador de PvP. Vários geradores novos do mesmo tipo também podem ser combinados em um único pacote no Item Combiner do HERO: o mesmo efeito, em um único espaço da bolsa.
+
+**Armas relíquia.**
+As armas relíquia dos níveis II a IV agora custam menos, e as relíquias lança-chamas agora se chamam Inferno Relíquia.
+
+**Munições e Rare Ore.**
+Munições cheias podem ser convertidas na versão de maior capacidade no Item Combiner do HERO, e o Rare Ore agora se transforma ali em Talic's Crystal. A aba Assembly lista todas as conversões.
+
+**Sky Battleground e Infernal Towers.**
+O Sky Battleground e as Infernal Towers foram rebalanceados.
+
+**Casa de leilões.**
+Um anúncio agora fica à venda por 30 dias em vez de 3.
+
+**Veteran's Daily Hunt.**
+Os três selos não podiam ser entregues ao HERO. Isso foi corrigido. Obrigado pelo aviso!
+
+**Nomes de mapas.**
+Cauldron Volcanic Area e Crag Mine Field agora são escritos da mesma forma em todos os lugares.
+
+**Caravan's Time and Space Key.**
+A descrição agora indica nível 66 ou mais, como o portal exige.
+
+**Traduções.**
+Em russo, as descrições de itens, a interface, as missões, os nomes de monstros e as missões das masmorras de batalha agora estão traduzidos. Em português, mais partes da interface e as novas janelas de guilda foram traduzidas.
+
+**Proteção do cliente.**
+A proteção do cliente do jogo contra programas de trapaça foi reforçada.
+
 ## 22 de novembro de 2026 — atualização do servidor e do cliente
 
 Abra o launcher para receber a atualização.

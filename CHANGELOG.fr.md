@@ -2,6 +2,46 @@
 
 # Journal des modifications
 
+## 28 novembre 2026 — mise à jour du serveur et du client
+
+Lancez le launcher pour récupérer la mise à jour.
+
+**Les guildes, refaites.**
+Les guildes ont désormais un Guild Hall : une seule fenêtre pour tout ce que votre guilde fait ensemble. Ouvrez-la auprès du Guild Steward de votre salle de guilde, ou avec %guildhall. Elle apporte les niveaux de guilde, la Guild Blessing, les quêtes quotidiennes de guilde et le Guild Merit, un donjon de guilde hebdomadaire avec ses propres boss et ses propres cartes, un atelier pour les armures et les capes de guilde, un coffre partagé, et un onglet Guide qui explique chaque règle. Les membres d'une même guilde peuvent aussi grouper sur un plus grand écart de niveaux.
+
+**Horaires des boss en jeu.**
+Tapez %boss pour savoir quand les boss reviennent sur chaque carte, ou %boss here pour la carte où vous êtes.
+
+**Générateurs.**
+Les générateurs s'achètent désormais en pile chez le marchand PvP. Plusieurs générateurs neufs du même type peuvent aussi être combinés en un seul pack au Item Combiner du HERO : le même effet, dans une seule case du sac.
+
+**Armes reliques.**
+Les armes reliques des paliers II à IV coûtent moins cher, et les reliques lance-flammes s'appellent désormais Relic Inferno.
+
+**Munitions et Rare Ore.**
+Les munitions pleines peuvent être converties en leur version de plus grande capacité au Item Combiner du HERO, et le Rare Ore s'y transforme désormais en Talic's Crystal. L'onglet Assembly liste toutes les conversions.
+
+**Sky Battleground et Infernal Towers.**
+Le Sky Battleground et les Infernal Towers ont été rééquilibrés.
+
+**Hôtel des ventes.**
+Une annonce reste désormais en vente 30 jours au lieu de 3.
+
+**Veteran's Daily Hunt.**
+Les trois sceaux ne pouvaient pas être rendus au HERO. C'est corrigé. Merci pour le signalement !
+
+**Noms de cartes.**
+Cauldron Volcanic Area et Crag Mine Field s'écrivent désormais de la même façon partout.
+
+**Caravan's Time and Space Key.**
+Sa description indique désormais le niveau 66 et plus, comme l'exige le portail.
+
+**Traductions.**
+En russe, les descriptions d'objets, l'interface, les quêtes, les noms de monstres et les missions des donjons de combat sont désormais traduits. En portugais, une plus grande partie de l'interface et les nouvelles fenêtres de guilde sont traduites.
+
+**Protection du client.**
+La protection du client de jeu contre les logiciels de triche a été renforcée.
+
 ## 22 novembre 2026 — mise à jour du serveur et du client
 
 Lancez le launcher pour récupérer la mise à jour.

@@ -2,6 +2,46 @@
 
 # Changelog
 
+## 28 November 2026 — server and client update
+
+Run the launcher to get the update.
+
+**Guilds, rebuilt.**
+Guilds now have a Guild Hall: one window for everything your guild does together. Open it at the Guild Steward in your guild room, or with %guildhall. It brings guild levels, the Guild Blessing, guild daily quests and Guild Merit, a weekly guild dungeon with its own bosses and maps, a workshop for guild armor sets and guild capes, a shared vault, and a Guide tab that explains every rule. Guildmates can also party across a wider level range.
+
+**Boss timers in game.**
+Type %boss to see when the bosses are due on every map, or %boss here for the map you are on.
+
+**Generators.**
+Generators can now be bought in a stack at the PvP merchant. Several fresh generators of the same kind can also be combined into one pack at the HERO's Item Combiner: the same effect, in one bag slot.
+
+**Relic weapons.**
+Relic weapons of tiers II to IV now cost less, and the flame-thrower relics are now called Relic Inferno.
+
+**Ammunition and Rare Ore.**
+Full ammunition can be converted into its higher-capacity kind at the HERO's Item Combiner, and Rare Ore now turns into Talic's Crystal there. The Assembly tab lists every conversion.
+
+**Sky Battleground and Infernal Towers.**
+The Sky Battleground and the Infernal Towers have been rebalanced.
+
+**Auction House.**
+A listing now stays up for 30 days instead of 3.
+
+**Veteran's Daily Hunt.**
+The three seals could not be handed in to the HERO. This is fixed. Thanks for the report!
+
+**Map names.**
+Cauldron Volcanic Area and Crag Mine Field are now spelled the same way everywhere.
+
+**Caravan's Time and Space Key.**
+Its description now says level 66 and above, as the portal requires.
+
+**Translations.**
+In Russian, item descriptions, the interface, quests, monster names and battle dungeon missions are now translated. In Portuguese, more of the interface and the new guild windows are translated.
+
+**Client protection.**
+The game client's protection against cheat software has been reinforced.
+
 ## 22 November 2026 — server and client update
 
 Run the launcher to get the update.
