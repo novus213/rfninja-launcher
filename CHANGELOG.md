@@ -857,7 +857,7 @@ Isis and Hecate have been rebalanced, for all animus levels, sealed animus inclu
 ## 17 October 2026
 
 **Dalant limit raised to 4 billion, with automatic Ingots of Dalant.**
-You can now carry up to 4,000,000,000 Dalant. Everything above 1,500,000,000 is automatically turned into Ingots of Dalant (500,000,000 each) when you log in, every minute while you play and when you log out, as long as your bag has room; ingots stack on the ones you already carry. Below 2,000,000,000 nothing is converted. Cash an ingot at the Ingot Exchange (up to 1,999,999,999 carried), or buy one there. Do not sell ingots to a regular shop: it only pays 450,000,000.
+You can now carry up to 4,000,000,000 Dalant. The excess is automatically turned into Ingots of Dalant (500,000,000 each), as long as your bag has room; ingots stack on the ones you already carry. When you log out, you keep between 1,500,000,000 and 2,000,000,000; while you play, conversion only starts at 3,500,000,000 and leaves you 3,000,000,000. Cash an ingot at the Ingot Exchange (while you carry less than 3,500,000,000), or buy one there. Do not sell ingots to a regular shop: it only pays 450,000,000.
 
 **Ingots in the bank are free to withdraw.**
 Taking Ingots of Dalant out of the bank no longer costs anything.

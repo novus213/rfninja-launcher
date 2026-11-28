@@ -857,7 +857,7 @@ A Isis e a Hecate foram reequilibradas, para todos os níveis de animus, incluin
 ## 17 de outubro de 2026
 
 **Limite de Dalant elevado para 4 bilhões, com Ingots of Dalant automáticos.**
-Agora você pode carregar até 4.000.000.000 de Dalant. Tudo o que passar de 1.500.000.000 é transformado automaticamente em Ingots of Dalant (500.000.000 cada) quando você entra, a cada minuto enquanto joga e quando sai, desde que haja espaço na sua bolsa; os lingotes se empilham sobre os que você já carrega. Abaixo de 2.000.000.000 nada é convertido. Troque um lingote no Ingot Exchange (até 1.999.999.999 carregados) ou compre um lá. Não venda lingotes em uma loja comum: ela só paga 450.000.000.
+Agora você pode carregar até 4.000.000.000 de Dalant. O excesso é transformado automaticamente em Ingots of Dalant (500.000.000 cada), desde que haja espaço na sua bolsa; os lingotes se empilham sobre os que você já carrega. Ao sair do jogo, você fica com 1.500.000.000 a 2.000.000.000; enquanto joga, a conversão só começa em 3.500.000.000 e deixa 3.000.000.000 com você. Troque um lingote no Ingot Exchange (enquanto carregar menos de 3.500.000.000) ou compre um lá. Não venda lingotes em uma loja comum: ela só paga 450.000.000.
 
 **Retirar lingotes do banco é gratuito.**
 Tirar Ingots of Dalant do banco não custa mais nada.

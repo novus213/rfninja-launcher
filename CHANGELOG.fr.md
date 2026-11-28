@@ -857,7 +857,7 @@ Isis et Hecate ont été rééquilibrées, à tous les niveaux d'animus, animus 
 ## 17 octobre 2026
 
 **Plafond de Dalant relevé à 4 milliards, avec des lingots automatiques.**
-Vous pouvez désormais porter jusqu'à 4 000 000 000 de Dalant. Tout ce qui dépasse 1 500 000 000 est automatiquement converti en Lingots de Dalant (500 000 000 chacun) à la connexion, toutes les minutes en jeu et à la déconnexion, s'il y a de la place dans votre sac ; les lingots s'empilent sur ceux que vous portez déjà. Sous 2 000 000 000, rien n'est converti. Encaissez un lingot à l'Ingot Exchange (jusqu'à 1 999 999 999 portés), ou achetez-en un. Ne revendez pas un lingot à un marchand ordinaire : il ne le reprend qu'à 450 000 000.
+Vous pouvez désormais porter jusqu'à 4 000 000 000 de Dalant. L'excédent est automatiquement converti en Lingots de Dalant (500 000 000 chacun), s'il y a de la place dans votre sac ; les lingots s'empilent sur ceux que vous portez déjà. À la déconnexion, il vous reste entre 1 500 000 000 et 2 000 000 000 ; en jeu, la conversion ne commence qu'à 3 500 000 000 et vous laisse 3 000 000 000. Encaissez un lingot à l'Ingot Exchange (tant que vous portez moins de 3 500 000 000), ou achetez-en un. Ne revendez pas un lingot à un marchand ordinaire : il ne le reprend qu'à 450 000 000.
 
 **Retirer des lingots de la banque est gratuit.**
 Sortir des Lingots de Dalant de la banque ne coûte plus rien.
