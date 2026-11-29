@@ -2,6 +2,13 @@
 
 # Journal des modifications
 
+## 29 novembre 2026 — mise à jour du client (Guild Hall)
+
+Lancez le launcher pour récupérer la mise à jour.
+
+**Guild Hall.**
+L'onglet Daily explique désormais le fonctionnement des quêtes quotidiennes de guilde : vos victimes comptent toutes seules, une quête « (trophy) » demande ses trophées, et les récompenses se réclament dans votre salle de guilde. Plusieurs libellés du Guild Hall sont plus clairs, avec des textes russes et portugais mis à jour.
+
 ## 29 novembre 2026 (après-midi) — mise à jour du serveur et du client
 
 Lancez le launcher pour récupérer la mise à jour.

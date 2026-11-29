@@ -2,6 +2,13 @@
 
 # Registro de alterações
 
+## 29 de novembro de 2026 — atualização do cliente (Guild Hall)
+
+Abra o launcher para receber a atualização.
+
+**Guild Hall.**
+A aba Daily agora explica como funcionam as missões diárias de guilda: seus abates contam sozinhos, uma missão "(trofeu)" exige seus troféus, e as recompensas são resgatadas na sala da sua guilda. Vários textos do Guild Hall ficaram mais claros, com textos em russo e português atualizados.
+
 ## 29 de novembro de 2026 (tarde) — atualização do servidor e do cliente
 
 Abra o launcher para receber a atualização.

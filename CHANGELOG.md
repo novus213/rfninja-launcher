@@ -2,6 +2,13 @@
 
 # Changelog
 
+## 29 November 2026 — client update (Guild Hall)
+
+Run the launcher to get the update.
+
+**Guild Hall.**
+The Daily tab now explains how guild daily quests work: your kills count by themselves, a "(trophy)" quest needs its trophies, and rewards are claimed in your guild room. Several Guild Hall labels are clearer, with updated Russian and Portuguese texts.
+
 ## 29 November 2026 (afternoon) — server and client update
 
 Run the launcher to get the update.
