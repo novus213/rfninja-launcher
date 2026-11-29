@@ -2,6 +2,13 @@
 
 # Changelog
 
+## 29 November 2026 (evening) — client update
+
+Run the launcher to get the update.
+
+**Flame launchers.**
+The flame of some flame launchers came out of the ground instead of the weapon. It now comes out of the weapon. Thanks for the report!
+
 ## 29 November 2026 — client update (Guild Hall)
 
 Run the launcher to get the update.

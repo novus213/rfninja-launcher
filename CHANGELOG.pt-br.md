@@ -2,6 +2,13 @@
 
 # Registro de alterações
 
+## 29 de novembro de 2026 (noite) — atualização do cliente
+
+Abra o launcher para receber a atualização.
+
+**Lança-chamas.**
+O jato de alguns lança-chamas saía do chão em vez da arma. Agora ele sai da arma. Obrigado pelo aviso!
+
 ## 29 de novembro de 2026 — atualização do cliente (Guild Hall)
 
 Abra o launcher para receber a atualização.

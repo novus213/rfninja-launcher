@@ -2,6 +2,13 @@
 
 # Journal des modifications
 
+## 29 novembre 2026 (soir) — mise à jour du client
+
+Lancez le launcher pour récupérer la mise à jour.
+
+**Lance-flammes.**
+Le jet de certains lance-flammes partait du sol au lieu de l'arme. Il sort maintenant de l'arme. Merci pour le signalement !
+
 ## 29 novembre 2026 — mise à jour du client (Guild Hall)
 
 Lancez le launcher pour récupérer la mise à jour.
