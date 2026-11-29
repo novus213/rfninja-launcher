@@ -2,6 +2,28 @@
 
 # Registro de alterações
 
+## 29 de novembro de 2026 — atualização do servidor e do cliente
+
+Abra o launcher para receber a atualização.
+
+**Eleição do líder da raça.**
+Cada computador agora tem um voto, mesmo quando vários jogadores compartilham a mesma conexão de internet.
+
+**Materiais de guilda no banco.**
+O Guild Merit, o Guild Hunter's Sigil e os outros materiais de criação da guilda agora podem ser guardados no seu banco. Coloque-os de volta na bolsa antes de gastá-los no balcão da guilda ou na oficina. Obrigado pela sugestão!
+
+**Poções de recompensa de missão.**
+As poções de ataque e de defesa dadas como recompensa de missão (Offense Charger, Defense Charger, Bust Potion e Protect Potion [Quest]) e as Small Emperial, Union e Alliance RewardBox agora ficam com o personagem que as ganhou: não podem mais ser trocadas, enviadas por correio, jogadas no chão nem guardadas no banco. As que já estão no banco ainda podem ser retiradas.
+
+**Missões diárias da guilda.**
+Uma missão de coleta agora mostra "(trofeu)" depois do monstro: os troféus não caem a cada monstro abatido. Não há nada para aceitar, suas mortes contam sozinhas, e as recompensas são resgatadas na sala da sua guilda. Obrigado pelo aviso!
+
+**Cofre da guilda.**
+Para quem já estava em uma guilda, os três dias exigidos antes de retirar itens do cofre contavam a partir da atualização das guildas, e não do dia em que entrou na guilda. Corrigido. Obrigado pelo aviso!
+
+**Mysterious Weapon e Armor [Rare M].**
+As compradas no Foreign Vendor eram recusadas pelo Item Combiner do HERO. Coloque uma sozinha no combinador: ela se torna utilizável, com sete espaços vazios, de graça. Depois, duas delas e um talic adicionam o primeiro talic a uma arma ou armadura [Rare M] com sete espaços, e a sua arma ou armadura é mantida se a combinação falhar. Obrigado pelo aviso!
+
 ## 28 de novembro de 2026 — atualização do servidor e do cliente
 
 Abra o launcher para receber a atualização.

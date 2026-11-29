@@ -2,6 +2,28 @@
 
 # Changelog
 
+## 29 November 2026 — server and client update
+
+Run the launcher to get the update.
+
+**Race leader election.**
+Each computer now has one vote, even when several players share the same internet connection.
+
+**Guild materials in the bank.**
+Guild Merit, the Guild Hunter's Sigil and the other guild crafting materials can now be stored in your bank. Take them back into your bag before spending them at the guild counter or the workshop. Thanks for the suggestion!
+
+**Quest reward potions.**
+The attack and defense potions given as quest rewards (Offense Charger, Defense Charger, Bust Potion and Protect Potion [Quest]) and the Small Emperial, Union and Alliance RewardBoxes now stay with the character who earned them: they can no longer be traded, mailed, dropped or put in the bank. Those already in a bank can still be taken out.
+
+**Guild daily quests.**
+A collect quest now shows "(trophy)" after its monster: its trophies do not drop on every kill. There is nothing to accept, your kills count by themselves, and rewards are claimed in your guild room. Thanks for the report!
+
+**Guild vault.**
+For members who were already in a guild, the three days needed before withdrawing from the vault counted from the guild update instead of the day they joined. This is fixed. Thanks for the report!
+
+**Mysterious Weapon and Armor [Rare M].**
+The ones bought from the Foreign Vendor were refused by the HERO's Item Combiner. Put one alone in the combiner: it becomes a usable one with seven empty slots, for free. Two of them and a talic then add the first talic to a seven-slot [Rare M] weapon or armor, and your weapon or armor is kept if the combination fails. Thanks for the report!
+
 ## 28 November 2026 — server and client update
 
 Run the launcher to get the update.

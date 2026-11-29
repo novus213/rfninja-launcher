@@ -2,6 +2,28 @@
 
 # Journal des modifications
 
+## 29 novembre 2026 — mise à jour du serveur et du client
+
+Lancez le launcher pour récupérer la mise à jour.
+
+**Élection du chef de race.**
+Chaque ordinateur a désormais une voix, même quand plusieurs joueurs partagent la même connexion internet.
+
+**Matériaux de guilde en banque.**
+Le Guild Merit, le Guild Hunter's Sigil et les autres matériaux d'artisanat de guilde peuvent désormais être rangés dans votre banque. Reprenez-les dans votre sac avant de les dépenser au comptoir de guilde ou à l'atelier. Merci pour la suggestion !
+
+**Potions de récompense de quête.**
+Les potions d'attaque et de défense données en récompense de quête (Offense Charger, Defense Charger, Bust Potion et Protect Potion [Quest]) et les Small Emperial, Union et Alliance RewardBox restent désormais au personnage qui les a gagnées : elles ne peuvent plus être échangées, envoyées par courrier, jetées au sol ni rangées en banque. Celles déjà en banque peuvent toujours en être retirées.
+
+**Quêtes quotidiennes de guilde.**
+Une quête de collecte affiche désormais « (trophy) » après son monstre : ses trophées ne tombent pas à chaque monstre tué. Il n'y a rien à accepter, vos victimes comptent toutes seules, et les récompenses se réclament dans votre salle de guilde. Merci pour le signalement !
+
+**Coffre de guilde.**
+Pour les membres déjà dans une guilde, les trois jours exigés avant de retirer du coffre se comptaient depuis la mise à jour des guildes, et non depuis leur entrée dans la guilde. C'est corrigé. Merci pour le signalement !
+
+**Mysterious Weapon et Armor [Rare M].**
+Celles achetées au Foreign Vendor étaient refusées par l'Item Combiner du HERO. Posez-en une seule dans le combinateur : elle devient utilisable, avec sept emplacements vides, gratuitement. Deux d'entre elles et un talic ajoutent ensuite le premier talic à une arme ou une armure [Rare M] à sept emplacements, et votre arme ou votre armure est conservée si la combinaison échoue. Merci pour le signalement !
+
 ## 28 novembre 2026 — mise à jour du serveur et du client
 
 Lancez le launcher pour récupérer la mise à jour.
