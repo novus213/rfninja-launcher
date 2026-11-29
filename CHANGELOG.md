@@ -2,6 +2,19 @@
 
 # Changelog
 
+## 29 November 2026 (afternoon) — server and client update
+
+Run the launcher to get the update.
+
+**Sonium and Magius Siege Kits.**
+The Shining and Sniper Sonium and Magius Siege Kits now have three times their durability (1,500 instead of 500). Their price was raised in the same proportion, so the cost per use does not change. Thanks for the suggestion!
+
+**Almighty Beeper.**
+A locked Almighty Beeper showed "Network Data Type Error" and could not be used. It works again, and stays locked against selling, dropping and trading. Thanks for the report!
+
+**Race leader election.**
+A character whose account is permanently banned can no longer stand in the race leader election: it is left out of the ballot.
+
 ## 29 November 2026 — server and client update
 
 Run the launcher to get the update.

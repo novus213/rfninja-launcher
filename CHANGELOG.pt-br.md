@@ -2,6 +2,19 @@
 
 # Registro de alterações
 
+## 29 de novembro de 2026 (tarde) — atualização do servidor e do cliente
+
+Abra o launcher para receber a atualização.
+
+**Siege Kits Sonium e Magius.**
+Os Shining e Sniper Sonium e Magius Siege Kits agora têm o triplo de durabilidade (1.500 em vez de 500). O preço subiu na mesma proporção, então o custo por uso não muda. Obrigado pela sugestão!
+
+**Almighty Beeper.**
+Um Almighty Beeper bloqueado mostrava "Network Data Type Error" e não podia ser usado. Ele voltou a funcionar e continua protegido contra venda, descarte e troca. Obrigado pelo aviso!
+
+**Eleição do líder da raça.**
+Um personagem cuja conta foi banida permanentemente não pode mais se candidatar na eleição do líder da raça: ele é retirado da cédula.
+
 ## 29 de novembro de 2026 — atualização do servidor e do cliente
 
 Abra o launcher para receber a atualização.

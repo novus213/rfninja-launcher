@@ -2,6 +2,19 @@
 
 # Journal des modifications
 
+## 29 novembre 2026 (après-midi) — mise à jour du serveur et du client
+
+Lancez le launcher pour récupérer la mise à jour.
+
+**Kits de siège Sonium et Magius.**
+Les Shining et Sniper Sonium et Magius Siege Kits ont désormais trois fois plus de durabilité (1 500 au lieu de 500). Leur prix a été relevé dans la même proportion : le coût par utilisation ne change pas. Merci pour la suggestion !
+
+**Almighty Beeper.**
+Un Almighty Beeper verrouillé affichait « Network Data Type Error » et ne pouvait pas servir. Il fonctionne de nouveau, et reste protégé contre la vente, le jet au sol et l'échange. Merci pour le signalement !
+
+**Élection du chef de race.**
+Un personnage dont le compte est banni définitivement ne peut plus se présenter à l'élection du chef de race : il est retiré du bulletin.
+
 ## 29 novembre 2026 — mise à jour du serveur et du client
 
 Lancez le launcher pour récupérer la mise à jour.
