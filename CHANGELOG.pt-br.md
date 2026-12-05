@@ -2,6 +2,39 @@
 
 # Registro de alterações
 
+## 1 de dezembro de 2026 — atualização do servidor
+
+**Guia: Protect Stone.**
+O guia do jogo agora diz claramente que a Protect Stone não protege armas [Type D] e que ela só é consumida quando salva o seu item. Até o próximo reinício do servidor, os jogadores que leem o guia em russo ou em português veem essa linha em inglês.
+
+**Anúncios da Casa de Leilões.**
+Alguns novos anúncios e algumas compras não eram mais anunciados, no jogo e no Discord. Eles voltaram a ser anunciados.
+
+## 30 de novembro de 2026 — atualização do servidor e do cliente
+
+Abra o launcher para receber a atualização.
+
+**Janela de horários dos chefes.**
+Uma nova janela mostra quando os chefes devem aparecer. Abra-a pelo seu ícone, que você pode mover na tela, e clique em um mapa para ver os chefes dele.
+
+**Ícone do Guild Hall.**
+Um ícone do Guild Hall agora abre a janela do Guild Hall, e você pode movê-lo na tela. Fora da sala da guilda, você pode consultar a janela; o que exige a sala fica em cinza.
+
+**Aba Assembly.**
+Nas receitas de troca no mesmo nível, a lista Assembly podia mostrar um item de outra raça. Agora ela mostra o item que você realmente vai receber. Obrigado pelo aviso!
+
+**Masmorra da guilda.**
+A missão agora descreve seus objetivos. O verdadeiro limite de tempo do seu nível (30, 40 ou 50 minutos) é anunciado na entrada, com lembretes antes do fim, e a tela da masmorra fecha corretamente quando você é retirado. Os pontos de surgimento dos monstros foram ajustados, e o chefe do Posto Avançado não fica mais fora da sua área.
+
+**Equilíbrio dos MAU.**
+O equilíbrio dos MAU foi ajustado.
+
+**Guardiões da Chip War.**
+Os guardiões da Chip War foram ajustados.
+
+**Segurança.**
+A proteção do jogo foi melhorada.
+
 ## 29 de novembro de 2026 (noite) — atualização do cliente
 
 Abra o launcher para receber a atualização.

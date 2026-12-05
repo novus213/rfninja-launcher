@@ -2,6 +2,39 @@
 
 # Changelog
 
+## 1 December 2026 — server update
+
+**Protect Stone guide.**
+The in-game guide now says clearly that the Protect Stone does not protect [Type D] weapons, and that it is used up only when it saves your item. Until the next server restart, players using the Russian or Portuguese guide see this line in English.
+
+**Auction House announcements.**
+Some new listings and some purchases were no longer announced, in game and on Discord. They are announced again.
+
+## 30 November 2026 — server and client update
+
+Run the launcher to get the update.
+
+**Boss Timers window.**
+A new window shows when the bosses are due. Open it from its icon, which you can move on your screen, and click a map to see its bosses.
+
+**Guild Hall icon.**
+A Guild Hall icon now opens the Guild Hall window, and you can move it on your screen. Outside your guild room you can browse the window; what needs the room stays greyed out.
+
+**Assembly tab.**
+For same-level change recipes, the Assembly list could show an item of another race. It now shows the item you will actually get. Thanks for the report!
+
+**Guild dungeon.**
+The mission now describes its goals. The real time limit of your tier (30, 40 or 50 minutes) is announced when you enter, with reminders before the end, and the dungeon display closes properly when you are sent out. Monster spawn points were adjusted, and the Outpost boss no longer stands outside its area.
+
+**MAU balance.**
+MAU balance has been adjusted.
+
+**Chip War guardians.**
+Chip War guardians have been adjusted.
+
+**Security.**
+Game protection has been improved.
+
 ## 29 November 2026 (evening) — client update
 
 Run the launcher to get the update.

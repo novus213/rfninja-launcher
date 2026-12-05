@@ -2,6 +2,39 @@
 
 # Journal des modifications
 
+## 1er décembre 2026 — mise à jour du serveur
+
+**Guide : Protect Stone.**
+Le guide en jeu dit maintenant clairement que la Protect Stone ne protège pas les armes [Type D], et qu'elle n'est consommée que lorsqu'elle sauve votre objet. Jusqu'au prochain redémarrage du serveur, les joueurs qui lisent le guide en russe ou en portugais voient cette ligne en anglais.
+
+**Annonces de l'Hôtel des ventes.**
+Certaines nouvelles mises en vente et certains achats n'étaient plus annoncés, en jeu et sur Discord. Ils sont de nouveau annoncés.
+
+## 30 novembre 2026 — mise à jour du serveur et du client
+
+Lancez le launcher pour récupérer la mise à jour.
+
+**Fenêtre des horaires de boss.**
+Une nouvelle fenêtre indique quand les boss doivent apparaître. Ouvrez-la depuis son icône, que vous pouvez déplacer à l'écran, et cliquez sur une carte pour voir ses boss.
+
+**Icône Guild Hall.**
+Une icône Guild Hall ouvre maintenant la fenêtre Guild Hall, et vous pouvez la déplacer à l'écran. Hors de votre salle de guilde, vous pouvez consulter la fenêtre ; ce qui exige la salle reste grisé.
+
+**Onglet Assembly.**
+Pour les recettes de changement au même niveau, la liste Assembly pouvait montrer un objet d'une autre race. Elle montre maintenant l'objet que vous obtiendrez réellement. Merci pour le signalement !
+
+**Donjon de guilde.**
+La mission décrit maintenant ses objectifs. La vraie limite de temps de votre palier (30, 40 ou 50 minutes) est annoncée à l'entrée, avec des rappels avant la fin, et l'affichage du donjon se ferme correctement quand vous en êtes sorti. Les points d'apparition des monstres ont été ajustés, et le boss de l'Avant-poste ne se tient plus hors de sa zone.
+
+**Équilibrage MAU.**
+L'équilibrage des MAU a été ajusté.
+
+**Gardiens de la Chip War.**
+Les gardiens de la Chip War ont été ajustés.
+
+**Sécurité.**
+La protection du jeu a été améliorée.
+
 ## 29 novembre 2026 (soir) — mise à jour du client
 
 Lancez le launcher pour récupérer la mise à jour.
