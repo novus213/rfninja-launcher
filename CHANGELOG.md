@@ -2,6 +2,46 @@
 
 # Changelog
 
+## 5 December 2026 — server and client update
+
+Run the launcher to get the update (required).
+
+**HP display.**
+HP above 65,535 is now displayed correctly.
+
+**Guild bosses.**
+Dark Dagon, Dagan, Dagnu and the Black Dragon are now real guild bosses: much stronger, with reviewed loot. Level 75 gear and Ancient accessories were added, and low-level gear was removed.
+
+**Black Drake materials.**
+Black Drake materials can now be combined into 7-day items, at the Hero NPC.
+
+**Sky Battleground bosses.**
+Sky Battleground bosses give more Fragments of a fierce battle, Block of Battle and Shining Holy Water per kill. Voucher rewards were fixed so that every boss gives at least as much as Belphegore.
+
+**Santa Chooty.**
+Santa Chooty drops more Christmas loot.
+
+**Pit Boss icon.**
+The boss tracking (Pit Boss) icon could stay hidden. It is fixed.
+
+**Assembly window.**
+Many Black Dragon recipes were missing from the Assembly window. They now show up, and so do the Proof of the Battle recipes.
+
+**White weapons.**
+Some weapons looked white. It is fixed.
+
+**Russian and Portuguese.**
+Item names, rarity labels and map names were improved.
+
+**Permanent PvP weapons.**
+Permanent PvP weapons are cheaper.
+
+**Chip War.**
+Chip War stones are tougher, and guardians now take your defense into account.
+
+**Security.**
+Anti-cheat has been improved.
+
 ## 1 December 2026 — server update
 
 **Protect Stone guide.**

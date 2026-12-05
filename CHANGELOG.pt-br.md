@@ -2,6 +2,46 @@
 
 # Registro de alterações
 
+## 5 de dezembro de 2026 — atualização do servidor e do cliente
+
+Abra o launcher para receber a atualização (obrigatória).
+
+**Exibição de HP.**
+HP acima de 65.535 agora é exibido corretamente.
+
+**Chefes de guilda.**
+Dark Dagon, Dagan, Dagnu e o Black Dragon agora são verdadeiros chefes de guilda: muito mais fortes, com drops revistos. Foram adicionados equipamentos de nível 75 e acessórios Ancient, e os equipamentos de nível baixo foram removidos.
+
+**Materiais de Black Drake.**
+Os materiais de Black Drake agora podem ser combinados em itens de 7 dias, no NPC Hero.
+
+**Chefes do Sky Battleground.**
+Os chefes do Sky Battleground dão mais Fragments of a fierce battle, Block of Battle e Shining Holy Water por abate. As recompensas em vouchers foram corrigidas: cada chefe dá pelo menos tanto quanto Belphegore.
+
+**Santa Chooty.**
+Santa Chooty deixa cair mais itens de Natal.
+
+**Ícone Pit Boss.**
+O ícone de acompanhamento dos chefes (Pit Boss) podia ficar escondido. Corrigido.
+
+**Janela Assembly.**
+Muitas receitas do Black Dragon faltavam na janela Assembly. Agora elas aparecem, assim como as receitas Proof of the Battle.
+
+**Armas brancas.**
+Algumas armas apareciam brancas. Corrigido.
+
+**Russo e português.**
+Os nomes de itens, os rótulos de raridade e os nomes de mapas foram melhorados.
+
+**Armas PvP permanentes.**
+As armas PvP permanentes estão mais baratas.
+
+**Chip War.**
+As pedras da Chip War estão mais resistentes, e os guardiões agora levam a sua defesa em conta.
+
+**Segurança.**
+O anti-cheat foi melhorado.
+
 ## 1 de dezembro de 2026 — atualização do servidor
 
 **Guia: Protect Stone.**

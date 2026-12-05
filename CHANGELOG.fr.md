@@ -2,6 +2,46 @@
 
 # Journal des modifications
 
+## 5 décembre 2026 — mise à jour du serveur et du client
+
+Lancez le launcher pour récupérer la mise à jour (obligatoire).
+
+**Affichage des PV.**
+Les PV au-delà de 65 535 s'affichent maintenant correctement.
+
+**Boss de guilde.**
+Dark Dagon, Dagan, Dagnu et le Black Dragon sont maintenant de vrais boss de guilde : bien plus forts, avec un butin revu. De l'équipement de niveau 75 et des accessoires Ancient ont été ajoutés, et l'équipement de bas niveau a été retiré.
+
+**Matériaux de Black Drake.**
+Les matériaux de Black Drake peuvent maintenant être combinés en objets de 7 jours, auprès du PNJ Hero.
+
+**Boss du Sky Battleground.**
+Les boss du Sky Battleground donnent plus de Fragments of a fierce battle, de Block of Battle et de Shining Holy Water par victoire. Les récompenses en bons ont été corrigées : chaque boss donne au moins autant que Belphegore.
+
+**Santa Chooty.**
+Santa Chooty laisse tomber plus de butin de Noël.
+
+**Icône Pit Boss.**
+L'icône de suivi des boss (Pit Boss) pouvait rester cachée. C'est corrigé.
+
+**Fenêtre Assembly.**
+De nombreuses recettes du Black Dragon manquaient dans la fenêtre Assembly. Elles s'affichent maintenant, de même que les recettes Proof of the Battle.
+
+**Armes blanches.**
+Certaines armes apparaissaient toutes blanches. C'est corrigé.
+
+**Russe et portugais.**
+Les noms d'objets, les libellés de rareté et les noms de cartes ont été améliorés.
+
+**Armes PvP permanentes.**
+Les armes PvP permanentes coûtent moins cher.
+
+**Chip War.**
+Les pierres de la Chip War sont plus résistantes, et les gardiens tiennent maintenant compte de votre défense.
+
+**Sécurité.**
+L'anti-triche a été amélioré.
+
 ## 1er décembre 2026 — mise à jour du serveur
 
 **Guide : Protect Stone.**
