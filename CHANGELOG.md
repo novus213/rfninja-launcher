@@ -16,7 +16,7 @@ Dark Dagon, Dagan, Dagnu and the Black Dragon are now real guild bosses: much st
 Black Drake materials can now be combined into 7-day items, at the Hero NPC.
 
 **Sky Battleground bosses.**
-Sky Battleground bosses give more Fragments of a fierce battle, Block of Battle and Shining Holy Water per kill. Voucher rewards were fixed so that every boss gives at least as much as Belphegore.
+Sky Battleground boss rewards have been reviewed.
 
 **Santa Chooty.**
 Santa Chooty drops more Christmas loot.
@@ -37,7 +37,7 @@ Item names, rarity labels and map names were improved.
 Permanent PvP weapons are cheaper.
 
 **Chip War.**
-Chip War stones are tougher, and guardians now take your defense into account.
+Chip War balance has been adjusted.
 
 **Security.**
 Anti-cheat has been improved.

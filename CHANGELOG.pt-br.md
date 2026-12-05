@@ -16,7 +16,7 @@ Dark Dagon, Dagan, Dagnu e o Black Dragon agora são verdadeiros chefes de guild
 Os materiais de Black Drake agora podem ser combinados em itens de 7 dias, no NPC Hero.
 
 **Chefes do Sky Battleground.**
-Os chefes do Sky Battleground dão mais Fragments of a fierce battle, Block of Battle e Shining Holy Water por abate. As recompensas em vouchers foram corrigidas: cada chefe dá pelo menos tanto quanto Belphegore.
+As recompensas dos chefes do Sky Battleground foram revistas.
 
 **Santa Chooty.**
 Santa Chooty deixa cair mais itens de Natal.
@@ -37,7 +37,7 @@ Os nomes de itens, os rótulos de raridade e os nomes de mapas foram melhorados.
 As armas PvP permanentes estão mais baratas.
 
 **Chip War.**
-As pedras da Chip War estão mais resistentes, e os guardiões agora levam a sua defesa em conta.
+O equilíbrio da Chip War foi ajustado.
 
 **Segurança.**
 O anti-cheat foi melhorado.

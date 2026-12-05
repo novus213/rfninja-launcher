@@ -16,7 +16,7 @@ Dark Dagon, Dagan, Dagnu et le Black Dragon sont maintenant de vrais boss de gui
 Les matériaux de Black Drake peuvent maintenant être combinés en objets de 7 jours, auprès du PNJ Hero.
 
 **Boss du Sky Battleground.**
-Les boss du Sky Battleground donnent plus de Fragments of a fierce battle, de Block of Battle et de Shining Holy Water par victoire. Les récompenses en bons ont été corrigées : chaque boss donne au moins autant que Belphegore.
+Les récompenses des boss du Sky Battleground ont été revues.
 
 **Santa Chooty.**
 Santa Chooty laisse tomber plus de butin de Noël.
@@ -37,7 +37,7 @@ Les noms d'objets, les libellés de rareté et les noms de cartes ont été amé
 Les armes PvP permanentes coûtent moins cher.
 
 **Chip War.**
-Les pierres de la Chip War sont plus résistantes, et les gardiens tiennent maintenant compte de votre défense.
+L'équilibrage de la Chip War a été ajusté.
 
 **Sécurité.**
 L'anti-triche a été amélioré.

@@ -16,7 +16,7 @@ Dark Dagon, Dagan, Dagnu и Black Dragon теперь настоящие бос�
 Материалы Black Drake теперь можно объединять в предметы на 7 дней — у NPC Hero.
 
 **Боссы Sky Battleground.**
-Боссы Sky Battleground дают больше Fragments of a fierce battle, Block of Battle и Shining Holy Water за каждое убийство. Награды ваучерами исправлены: каждый босс даёт не меньше, чем Belphegore.
+Награды боссов Sky Battleground пересмотрены.
 
 **Santa Chooty.**
 Santa Chooty роняет больше рождественской добычи.
@@ -37,7 +37,7 @@ Santa Chooty роняет больше рождественской добычи
 Постоянное PvP-оружие стало дешевле.
 
 **Chip War.**
-Камни Chip War стали прочнее, а стражи теперь учитывают вашу защиту.
+Баланс Chip War скорректирован.
 
 **Безопасность.**
 Античит улучшен.
