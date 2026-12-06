@@ -2,6 +2,13 @@
 
 # Changelog
 
+## 6 December 2026 — launcher update
+
+The launcher updates itself the next time you open it.
+
+**Keyboard.**
+On a new install, the launcher now suggests QWERTY by default. If you already chose your layout, nothing changes: your AZERTY / QWERTY choice and your custom keys are kept. You can still switch on the login screen.
+
 ## 5 December 2026 — server and client update
 
 Run the launcher to get the update (required).

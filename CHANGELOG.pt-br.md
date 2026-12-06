@@ -2,6 +2,13 @@
 
 # Registro de alterações
 
+## 6 de dezembro de 2026 — atualização do launcher
+
+O launcher se atualiza sozinho na próxima vez que você abri-lo.
+
+**Teclado.**
+Em uma nova instalação, o launcher agora sugere QWERTY por padrão. Se você já escolheu o seu layout, nada muda: sua escolha AZERTY / QWERTY e suas teclas personalizadas são mantidas. Você ainda pode trocar na tela de login.
+
 ## 5 de dezembro de 2026 — atualização do servidor e do cliente
 
 Abra o launcher para receber a atualização (obrigatória).

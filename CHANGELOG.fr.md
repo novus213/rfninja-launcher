@@ -2,6 +2,13 @@
 
 # Journal des modifications
 
+## 6 décembre 2026 — mise à jour du launcher
+
+Le launcher se met à jour tout seul à sa prochaine ouverture.
+
+**Clavier.**
+Sur une nouvelle installation, le launcher propose désormais le QWERTY par défaut. Si vous avez déjà choisi votre disposition, rien ne change : votre choix AZERTY / QWERTY et vos touches personnalisées sont conservés. Vous pouvez toujours changer sur l'écran de connexion.
+
 ## 5 décembre 2026 — mise à jour du serveur et du client
 
 Lancez le launcher pour récupérer la mise à jour (obligatoire).
