@@ -2,6 +2,37 @@
 
 # Journal des modifications
 
+## 7 décembre 2026 — mise à jour du serveur et du client
+
+Lancez le launcher pour récupérer la mise à jour (obligatoire).
+
+**Nouvelles recettes d'artisanat.**
+De nouvelles recettes d'artisanat des niveaux 55 à 60 ont été ajoutées. Apprenez-les auprès du Profession Trainer ; certaines demandent aussi un nouvel objet-recette trouvé sur les monstres.
+
+**Nouvelles combinaisons.**
+Certains équipements Rare A peuvent maintenant être combinés en Rare C. Les accessoires Rusty peuvent devenir Abrasive, et les accessoires Rusty et Abrasive peuvent être améliorés jusqu'à +4 ; un essai raté peut détruire l'accessoire. Les Armor Ability peuvent être converties en un autre type.
+
+**Recyclage.**
+Les armures de niveau 65 à 75 dont vous n'avez plus besoin peuvent être recyclées en Transparent Halostone Piece, et certains butins qui ne servaient à rien se transforment maintenant en Rare Ore.
+
+**Nouveau donjon.**
+Un nouveau donjon est ouvert aux niveaux 50 à 59. Sa clé est vendue par le Hunter's Flem de chaque QG contre des points de chasse, en stock limité.
+
+**Matériaux d'artisanat.**
+Les donjons à clé donnent maintenant aussi des matériaux d'artisanat à la fin. Certains monstres et boss peuvent aussi en laisser tomber, rarement.
+
+**Boîte Pit Boss, niveaux 70 à 74.**
+La boîte Pit Boss des niveaux 70 à 74 tombe maintenant sur les boss de cette tranche, pour toutes les races, et contient des matériaux d'artisanat.
+
+**Fenêtre Professions.**
+La fenêtre Professions liste toutes les nouvelles recettes.
+
+**Atelier de guilde.**
+L'atelier de guilde propose de nouvelles recettes.
+
+**Sécurité.**
+L'anti-triche a été amélioré.
+
 ## 6 décembre 2026 — mise à jour du launcher
 
 Le launcher se met à jour tout seul à sa prochaine ouverture.

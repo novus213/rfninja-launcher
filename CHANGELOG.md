@@ -2,6 +2,37 @@
 
 # Changelog
 
+## 7 December 2026 — server and client update
+
+Run the launcher to get the update (required).
+
+**New crafting recipes.**
+New crafting recipes for levels 55 to 60 have been added. Learn them at the Profession Trainer; some of them also need a new recipe item found on monsters.
+
+**New combinations.**
+Some Rare A gear can now be combined into Rare C. Rusty accessories can become Abrasive, and Rusty and Abrasive accessories can be upgraded up to +4; a failed attempt can destroy the accessory. Armor Abilities can be converted into another type.
+
+**Recycling.**
+Level 65–75 armor you no longer need can be recycled into Transparent Halostone Pieces, and some loot that had no use now turns into Rare Ore.
+
+**New battle dungeon.**
+A new Battle Dungeon is open for levels 50–59. Its key, the Gateway Creating Key, is sold by the Hunter's Flem in each headquarters for Hunting Points, in limited stock.
+
+**Crafting materials.**
+Key dungeons now also reward crafting materials when you complete them. Some monsters and bosses can now drop crafting materials too, rarely.
+
+**Pit Boss box, levels 70–74.**
+The level 70–74 Pit Boss box now drops from bosses of that level range, for every race, and holds crafting materials.
+
+**Professions window.**
+The Professions window lists all the new recipes.
+
+**Guild workshop.**
+The guild workshop has new recipes.
+
+**Security.**
+Anti-cheat has been improved.
+
 ## 6 December 2026 — launcher update
 
 The launcher updates itself the next time you open it.

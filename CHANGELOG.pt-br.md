@@ -2,6 +2,37 @@
 
 # Registro de alterações
 
+## 7 de dezembro de 2026 — atualização do servidor e do cliente
+
+Abra o launcher para receber a atualização (obrigatória).
+
+**Novas receitas de criação.**
+Foram adicionadas novas receitas de criação dos níveis 55 a 60. Aprenda-as com o Profession Trainer; algumas também precisam de um novo item-receita encontrado em monstros.
+
+**Novas combinações.**
+Alguns equipamentos Rare A agora podem ser combinados em Rare C. Acessórios Rusty podem virar Abrasive, e acessórios Rusty e Abrasive podem ser melhorados até +4; uma tentativa que falha pode destruir o acessório. As Armor Ability podem ser convertidas em outro tipo.
+
+**Reciclagem.**
+Armaduras de nível 65 a 75 de que você não precisa mais podem ser recicladas em Transparent Halostone Piece, e alguns drops que não tinham uso agora viram Rare Ore.
+
+**Nova dungeon.**
+Uma nova dungeon está aberta para os níveis 50 a 59. A chave é vendida pelo Hunter's Flem de cada QG por Hunting Points, em estoque limitado.
+
+**Materiais de criação.**
+As dungeons com chave agora também dão materiais de criação ao final. Alguns monstros e chefes também podem derrubá-los, raramente.
+
+**Caixa Pit Boss, níveis 70 a 74.**
+A caixa Pit Boss dos níveis 70 a 74 agora cai dos chefes dessa faixa, para todas as raças, e contém materiais de criação.
+
+**Janela Professions.**
+A janela Professions lista todas as novas receitas.
+
+**Oficina da guilda.**
+A oficina da guilda tem novas receitas.
+
+**Segurança.**
+O anti-cheat foi melhorado.
+
 ## 6 de dezembro de 2026 — atualização do launcher
 
 O launcher se atualiza sozinho na próxima vez que você abri-lo.
