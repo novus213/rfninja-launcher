@@ -2,6 +2,19 @@
 
 # Changelog
 
+## 8 December 2026 (night) — server and client update
+
+Run the launcher to get the update (required).
+
+**Dark Hole [Lv 75-80].**
+A new Battle Dungeon for levels 75 to 80, hard and made for full parties. Its key is sold by the Hunter's Flem for Hunting Points, in limited stock, and each account can buy one per week. Every member of a successful run receives a reward box with crafting materials and a bonus. The final boss can rarely drop exclusive Dark Hole gear — a cape or an amulet — and a level 80 helmet.
+
+**PvP vouchers.**
+The PvP merchants of the three neutral zones now sell vouchers for tier-4 upgrade jewels and for Protect Stones, paid with Certain PvP points. They are for level 75+ characters, with a small weekly limit per account, and cannot be traded.
+
+**High-level weekly contract: new rewards from 14 December.**
+From the week of 14 December, the contract tiers give new rewards: Protect Stones and tier-4 upgrade jewels at every tier, and a Transparent Halostone at the higher tiers. From that week on, each tier is paid once per computer, whatever the number of accounts played on it. This week keeps its current rewards.
+
 ## 8 December 2026 (late evening) — server update
 
 No download needed.

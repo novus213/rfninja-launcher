@@ -2,6 +2,19 @@
 
 # Journal des modifications
 
+## 8 décembre 2026 (nuit) — mise à jour serveur et client
+
+Lancez le lanceur pour récupérer la mise à jour (obligatoire).
+
+**Dark Hole [Lv 75-80].**
+Un nouveau Battle Dungeon pour les niveaux 75 à 80, difficile et pensé pour des groupes complets. Sa clef est vendue par le Hunter's Flem contre des Hunting Points, en stock limité, et chaque compte peut en acheter une par semaine. Chaque membre d'un passage réussi reçoit une boîte de récompense avec des matériaux d'artisanat et un bonus. Le boss final peut, rarement, laisser un équipement exclusif Dark Hole — une cape ou une amulette — et un casque de niveau 80.
+
+**Bons PvP.**
+Les marchands PvP des trois zones neutres vendent désormais des bons de joyaux d'amélioration de rang 4 et de Protect Stone, payés en points PvP certains. Ils sont réservés aux personnages de niveau 75 et plus, avec une petite limite hebdomadaire par compte, et ne s'échangent pas.
+
+**Contrat hebdomadaire de haut niveau : nouvelles récompenses dès le 14 décembre.**
+À partir de la semaine du 14 décembre, les paliers du contrat donnent de nouvelles récompenses : des Protect Stone et des joyaux d'amélioration de rang 4 à chaque palier, et une Transparent Halostone aux paliers les plus hauts. À partir de cette semaine-là, chaque palier est versé une fois par ordinateur, quel que soit le nombre de comptes joués dessus. La semaine en cours garde ses récompenses actuelles.
+
 ## 8 décembre 2026 (fin de soirée) — mise à jour serveur
 
 Aucun téléchargement nécessaire.
