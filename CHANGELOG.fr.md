@@ -2,6 +2,19 @@
 
 # Journal des modifications
 
+## 8 décembre 2026 (fin de soirée) — mise à jour serveur
+
+Aucun téléchargement nécessaire.
+
+**Contrat hebdomadaire de haut niveau : objectif de race.**
+Le contrat a désormais un objectif hebdomadaire par race. Quand les joueurs d'une race l'atteignent ensemble, chacun de ceux qui y ont vraiment participé reçoit des Protect Stone à la clôture de la semaine. Un seul compte par ordinateur est pris en compte.
+
+**Guildes d'honneur.**
+Les membres d'une guilde reçoivent désormais un message quand elle est choisie comme guilde d'honneur, quand elle perd ce titre, ou quand sa part est mise à jour.
+
+**Donjon de guilde.**
+Le donjon de guilde des niveaux 70-80 a désormais une ouverture de plus chaque semaine.
+
 ## 8 décembre 2026 (soir) — mise à jour du client (Guild Hall)
 
 Lancez le lanceur pour récupérer la mise à jour (obligatoire). Si vous êtes déjà en jeu, un message peut vous demander de redémarrer le jeu.
@@ -19,7 +32,7 @@ Une fabrication à la forge de guilde donne maintenant 2 potions au lieu d'une.
 Chaque joueur éligible peut maintenant recevoir jusqu'à 10 Talic Reward Box au lieu de 5. Les petits groupes reçoivent désormais une plus grande part de celle de leur race.
 
 **Contrat hebdomadaire de haut niveau.**
-Un quatrième palier est ajouté à 3 000 kills : deux Time Crystal et un Brilliant Lucky Crystal, à partir de cette semaine.
+Un quatrième palier est ajouté à 3 000 kills : un joyau de chaque type de niveau 4 et un Brilliant Lucky Crystal, à partir de cette semaine.
 
 ## 8 décembre 2026 — mise à jour du serveur et du client
 

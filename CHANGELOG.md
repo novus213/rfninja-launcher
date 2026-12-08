@@ -2,6 +2,19 @@
 
 # Changelog
 
+## 8 December 2026 (late evening) — server update
+
+No download needed.
+
+**High-level weekly contract: race goal.**
+The contract now has a weekly goal for each race. When the players of a race reach it together, everyone who took a real part receives Protect Stones at the weekly close. Only one account per computer counts.
+
+**Honor guilds.**
+Members of a guild now receive a message when it is chosen as an honor guild, when it loses that title, or when its share is updated.
+
+**Guild dungeon.**
+The level 70–80 guild dungeon now has one more opening each week.
+
 ## 8 December 2026 (evening) — client update (Guild Hall)
 
 Run the launcher to get the update (required). If you are already in game, a message may ask you to restart the game.
@@ -19,7 +32,7 @@ A craft at the guild forge now gives 2 potions instead of 1.
 Each eligible player can now receive up to 10 Talic Reward Boxes instead of 5. Small groups now get more of their race's share.
 
 **High-level weekly contract.**
-A fourth tier is added at 3,000 kills: two Time Crystals and one Brilliant Lucky Crystal, from this week.
+A fourth tier is added at 3,000 kills: one jewel of each tier-4 type and one Brilliant Lucky Crystal, from this week.
 
 ## 8 December 2026 — server and client update
 

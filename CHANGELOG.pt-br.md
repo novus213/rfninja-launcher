@@ -2,6 +2,19 @@
 
 # Registro de alterações
 
+## 8 de dezembro de 2026 (fim da noite) — atualização do servidor
+
+Nenhum download necessário.
+
+**Contrato semanal de alto nível: meta da raça.**
+O contrato agora tem uma meta semanal para cada raça. Quando os jogadores de uma raça a alcançam juntos, todos que participaram de verdade recebem Protect Stones no fechamento da semana. Só uma conta por computador é considerada.
+
+**Guildas de honra.**
+Os membros de uma guilda agora recebem uma mensagem quando ela é escolhida como guilda de honra, quando perde esse título ou quando sua parte é atualizada.
+
+**Masmorra de guilda.**
+A masmorra de guilda dos níveis 70–80 agora tem uma abertura a mais por semana.
+
 ## 8 de dezembro de 2026 (noite) — atualização do cliente (Guild Hall)
 
 Execute o launcher para obter a atualização (obrigatório). Se você já estiver no jogo, uma mensagem pode pedir para reiniciar o jogo.
@@ -19,7 +32,7 @@ Uma fabricação na forja da guilda agora dá 2 poções em vez de 1.
 Cada jogador elegível agora pode receber até 10 Talic Reward Box em vez de 5. Grupos pequenos agora recebem uma parte maior da cota da sua raça.
 
 **Contrato semanal de alto nível.**
-Um quarto nível foi adicionado em 3.000 abates: dois Time Crystal e um Brilliant Lucky Crystal, a partir desta semana.
+Um quarto nível foi adicionado em 3.000 abates: uma joia de nível 4 de cada tipo e um Brilliant Lucky Crystal, a partir desta semana.
 
 ## 8 de dezembro de 2026 — atualização do servidor e do cliente
 
