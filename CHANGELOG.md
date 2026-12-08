@@ -2,6 +2,16 @@
 
 # Changelog
 
+## 8 December 2026 (evening) — client update (Guild Hall)
+
+Run the launcher to get the update (required). If you are already in game, a message may ask you to restart the game.
+
+**Guild treasury.**
+The guild treasury showed 4,294,967,295 Dalant once it went above that amount. It now shows the real amount. No Dalant was lost.
+
+**Forge order.**
+The materials of a forge order showed item codes. They now show their names.
+
 ## 8 December 2026 — server and client update
 
 Run the launcher to get the update (required).

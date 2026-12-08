@@ -2,6 +2,16 @@
 
 # Registro de alterações
 
+## 8 de dezembro de 2026 (noite) — atualização do cliente (Guild Hall)
+
+Execute o launcher para obter a atualização (obrigatório). Se você já estiver no jogo, uma mensagem pode pedir para reiniciar o jogo.
+
+**Tesouro da guilda.**
+O tesouro da guilda mostrava 4.294.967.295 Dalant assim que passava desse valor. Agora mostra o valor real. Nenhum Dalant foi perdido.
+
+**Pedido da forja.**
+Os materiais de um pedido da forja mostravam códigos de itens. Agora mostram seus nomes.
+
 ## 8 de dezembro de 2026 — atualização do servidor e do cliente
 
 Execute o launcher para obter a atualização (obrigatório).

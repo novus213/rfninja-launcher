@@ -2,6 +2,16 @@
 
 # Journal des modifications
 
+## 8 décembre 2026 (soir) — mise à jour du client (Guild Hall)
+
+Lancez le lanceur pour récupérer la mise à jour (obligatoire). Si vous êtes déjà en jeu, un message peut vous demander de redémarrer le jeu.
+
+**Caisse de guilde.**
+La caisse de guilde affichait 4 294 967 295 Dalant dès qu'elle dépassait ce montant. Elle affiche maintenant le vrai montant. Aucun Dalant n'a été perdu.
+
+**Commande de forge.**
+Les matériaux d'une commande de forge affichaient des codes d'objets. Ils affichent maintenant leur nom.
+
 ## 8 décembre 2026 — mise à jour du serveur et du client
 
 Lancez le lanceur pour récupérer la mise à jour (obligatoire).
