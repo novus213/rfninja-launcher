@@ -32,7 +32,7 @@ Une fabrication à la forge de guilde donne maintenant 2 potions au lieu d'une.
 Chaque joueur éligible peut maintenant recevoir jusqu'à 10 Talic Reward Box au lieu de 5. Les petits groupes reçoivent désormais une plus grande part de celle de leur race.
 
 **Contrat hebdomadaire de haut niveau.**
-Un quatrième palier est ajouté à 3 000 kills : un joyau de chaque type de niveau 4 et un Brilliant Lucky Crystal, à partir de cette semaine.
+Un quatrième palier est ajouté à 3 000 kills : un joyau de chaque type de niveau 4 et une Transparent Halostone, à partir de cette semaine.
 
 ## 8 décembre 2026 — mise à jour du serveur et du client
 

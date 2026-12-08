@@ -32,7 +32,7 @@ Uma fabricação na forja da guilda agora dá 2 poções em vez de 1.
 Cada jogador elegível agora pode receber até 10 Talic Reward Box em vez de 5. Grupos pequenos agora recebem uma parte maior da cota da sua raça.
 
 **Contrato semanal de alto nível.**
-Um quarto nível foi adicionado em 3.000 abates: uma joia de nível 4 de cada tipo e um Brilliant Lucky Crystal, a partir desta semana.
+Um quarto nível foi adicionado em 3.000 abates: uma joia de nível 4 de cada tipo e uma Transparent Halostone, a partir desta semana.
 
 ## 8 de dezembro de 2026 — atualização do servidor e do cliente
 

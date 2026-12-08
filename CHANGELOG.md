@@ -32,7 +32,7 @@ A craft at the guild forge now gives 2 potions instead of 1.
 Each eligible player can now receive up to 10 Talic Reward Boxes instead of 5. Small groups now get more of their race's share.
 
 **High-level weekly contract.**
-A fourth tier is added at 3,000 kills: one jewel of each tier-4 type and one Brilliant Lucky Crystal, from this week.
+A fourth tier is added at 3,000 kills: one jewel of each tier-4 type and one Transparent Halostone, from this week.
 
 ## 8 December 2026 — server and client update
 
