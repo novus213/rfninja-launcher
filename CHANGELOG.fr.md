@@ -10,7 +10,7 @@ Lancez le lanceur pour récupérer la mise à jour (obligatoire).
 Les guildes qui tenaient les avant-postes les ont récupérés.
 
 **Gold Points.**
-Le minage peut maintenant aussi rapporter des Gold Points, et la boîte de la quête journalière peut contenir une capsule de Gold Points.
+La boîte de la quête journalière peut maintenant contenir une capsule de Gold Points.
 
 **Boutiques en Gold Points.**
 De nouveaux objets, dont deux Crafter's Box avec des matériaux d'artisanat. Certains objets sont en stock limité.

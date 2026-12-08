@@ -10,7 +10,7 @@ Run the launcher to get the update (required).
 The guilds that held the outposts have them back.
 
 **Gold Points.**
-Mining can now also reward Gold Points, and the daily quest box can contain a Gold Point capsule.
+The daily quest box can now contain a Gold Point capsule.
 
 **Gold Point shops.**
 New items, including two Crafter's Boxes with crafting materials. Some items are limited in stock.

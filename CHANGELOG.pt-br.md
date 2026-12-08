@@ -10,7 +10,7 @@ Execute o launcher para obter a atualização (obrigatório).
 As guildas que controlavam os postos avançados os recuperaram.
 
 **Gold Points.**
-A mineração agora também pode render Gold Points, e a caixa da missão diária pode conter uma cápsula de Gold Points.
+A caixa da missão diária agora pode conter uma cápsula de Gold Points.
 
 **Lojas de Gold Points.**
 Novos itens, incluindo duas Crafter's Box com materiais de criação. Alguns itens têm estoque limitado.
