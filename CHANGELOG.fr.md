@@ -15,6 +15,9 @@ Les matériaux d'une commande de forge affichaient des codes d'objets. Ils affic
 **Power et Defense Boost Potion.**
 Une fabrication à la forge de guilde donne maintenant 2 potions au lieu d'une.
 
+**Monstre commun de la Chip War.**
+Chaque joueur éligible peut maintenant recevoir jusqu'à 10 Talic Reward Box au lieu de 5. Les petits groupes reçoivent désormais une plus grande part de celle de leur race.
+
 ## 8 décembre 2026 — mise à jour du serveur et du client
 
 Lancez le lanceur pour récupérer la mise à jour (obligatoire).

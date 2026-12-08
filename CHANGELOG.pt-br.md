@@ -15,6 +15,9 @@ Os materiais de um pedido da forja mostravam códigos de itens. Agora mostram se
 **Power e Defense Boost Potion.**
 Uma fabricação na forja da guilda agora dá 2 poções em vez de 1.
 
+**Monstro comum da Chip War.**
+Cada jogador elegível agora pode receber até 10 Talic Reward Box em vez de 5. Grupos pequenos agora recebem uma parte maior da cota da sua raça.
+
 ## 8 de dezembro de 2026 — atualização do servidor e do cliente
 
 Execute o launcher para obter a atualização (obrigatório).
