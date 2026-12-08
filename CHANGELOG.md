@@ -18,6 +18,9 @@ A craft at the guild forge now gives 2 potions instead of 1.
 **Chip War common monster.**
 Each eligible player can now receive up to 10 Talic Reward Boxes instead of 5. Small groups now get more of their race's share.
 
+**High-level weekly contract.**
+A fourth tier is added at 3,000 kills: two Time Crystals and one Brilliant Lucky Crystal, from this week.
+
 ## 8 December 2026 — server and client update
 
 Run the launcher to get the update (required).
