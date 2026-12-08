@@ -12,6 +12,9 @@ La caisse de guilde affichait 4 294 967 295 Dalant dès qu'elle dépassait ce mo
 **Commande de forge.**
 Les matériaux d'une commande de forge affichaient des codes d'objets. Ils affichent maintenant leur nom.
 
+**Power et Defense Boost Potion.**
+Une fabrication à la forge de guilde donne maintenant 2 potions au lieu d'une.
+
 ## 8 décembre 2026 — mise à jour du serveur et du client
 
 Lancez le lanceur pour récupérer la mise à jour (obligatoire).

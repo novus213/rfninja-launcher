@@ -12,6 +12,9 @@ The guild treasury showed 4,294,967,295 Dalant once it went above that amount. I
 **Forge order.**
 The materials of a forge order showed item codes. They now show their names.
 
+**Power and Defense Boost Potions.**
+A craft at the guild forge now gives 2 potions instead of 1.
+
 ## 8 December 2026 — server and client update
 
 Run the launcher to get the update (required).

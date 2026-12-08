@@ -12,6 +12,9 @@ O tesouro da guilda mostrava 4.294.967.295 Dalant assim que passava desse valor.
 **Pedido da forja.**
 Os materiais de um pedido da forja mostravam códigos de itens. Agora mostram seus nomes.
 
+**Power e Defense Boost Potion.**
+Uma fabricação na forja da guilda agora dá 2 poções em vez de 1.
+
 ## 8 de dezembro de 2026 — atualização do servidor e do cliente
 
 Execute o launcher para obter a atualização (obrigatório).
