@@ -2,6 +2,25 @@
 
 # Changelog
 
+## 8 December 2026 — server and client update
+
+Run the launcher to get the update (required).
+
+**Outposts.**
+The guilds that held the outposts have them back.
+
+**Gold Points.**
+Mining can now also reward Gold Points, and the daily quest box can contain a Gold Point capsule.
+
+**Gold Point shops.**
+New items, including two Crafter's Boxes with crafting materials. Some items are limited in stock.
+
+**Professions window.**
+Some assembly items had no name; they now show their name.
+
+**In-game guide.**
+New answers in the FAQ (%guide), now also in Russian and Portuguese.
+
 ## 7 December 2026 — server and client update
 
 Run the launcher to get the update (required).

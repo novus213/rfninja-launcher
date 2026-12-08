@@ -2,6 +2,25 @@
 
 # Registro de alterações
 
+## 8 de dezembro de 2026 — atualização do servidor e do cliente
+
+Execute o launcher para obter a atualização (obrigatório).
+
+**Postos avançados.**
+As guildas que controlavam os postos avançados os recuperaram.
+
+**Gold Points.**
+A mineração agora também pode render Gold Points, e a caixa da missão diária pode conter uma cápsula de Gold Points.
+
+**Lojas de Gold Points.**
+Novos itens, incluindo duas Crafter's Box com materiais de criação. Alguns itens têm estoque limitado.
+
+**Janela Professions.**
+Alguns itens de montagem não tinham nome; agora o nome aparece.
+
+**Guia no jogo.**
+Novas respostas no FAQ (%guide), agora também em russo e português.
+
 ## 7 de dezembro de 2026 — atualização do servidor e do cliente
 
 Abra o launcher para receber a atualização (obrigatória).

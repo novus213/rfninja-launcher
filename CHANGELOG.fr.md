@@ -2,6 +2,25 @@
 
 # Journal des modifications
 
+## 8 décembre 2026 — mise à jour du serveur et du client
+
+Lancez le lanceur pour récupérer la mise à jour (obligatoire).
+
+**Avant-postes.**
+Les guildes qui tenaient les avant-postes les ont récupérés.
+
+**Gold Points.**
+Le minage peut maintenant aussi rapporter des Gold Points, et la boîte de la quête journalière peut contenir une capsule de Gold Points.
+
+**Boutiques en Gold Points.**
+De nouveaux objets, dont deux Crafter's Box avec des matériaux d'artisanat. Certains objets sont en stock limité.
+
+**Fenêtre Professions.**
+Certains objets d'assemblage n'avaient pas de nom ; ils affichent maintenant leur nom.
+
+**Guide en jeu.**
+De nouvelles réponses dans la FAQ (%guide), désormais aussi en russe et en portugais.
+
 ## 7 décembre 2026 — mise à jour du serveur et du client
 
 Lancez le launcher pour récupérer la mise à jour (obligatoire).
