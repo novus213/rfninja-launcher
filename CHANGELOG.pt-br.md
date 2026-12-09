@@ -19,7 +19,7 @@ Na janela de combinação, agora você pode decompor até 200 itens de espólio 
 Os Archmages não deixam mais itens da loja cash; em vez disso, deixam materiais de criação. O Grand Archmage agora deixa a Pit Boss Loot Box, como os outros chefes.
 
 **Cupons premium.**
-Suas 5 horas de jogo premium ativo agora se acumulam de um dia para o outro, com até 5 horas guardadas. Você pode obter 1 cupom por conta por dia, até 3 por computador. A 50 percent EXP Potion do HERO agora pode ser obtida com cupons; antes não podia ser obtida.
+Suas 5 horas de jogo premium ativo agora se acumulam de um dia para o outro, com até 5 horas guardadas. Você pode obter 1 cupom por conta por dia, até 3 por computador. A 50 percent EXP Potion do HERO agora pode ser obtida com 2 cupons; antes não podia ser obtida.
 
 **Guias.**
 Os textos dos guias em russo e em português foram atualizados, e o guia do Guild Hall agora menciona a abertura semanal extra da masmorra de guilda dos níveis 70–80.

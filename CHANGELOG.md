@@ -19,7 +19,7 @@ In the combination window, you can now decompose up to 200 booty items of the sa
 The Archmages no longer drop cash items; crafting materials drop instead. The Grand Archmage now drops the Pit Boss Loot Box, like the other bosses.
 
 **Premium coupons.**
-Your 5 hours of active premium play now add up across days, with up to 5 hours banked. You can get 1 coupon per account per day, up to 3 per computer. The 50 percent EXP Potion at HERO can now be obtained with coupons; it could not be obtained before.
+Your 5 hours of active premium play now add up across days, with up to 5 hours banked. You can get 1 coupon per account per day, up to 3 per computer. The 50 percent EXP Potion at HERO can now be obtained with 2 coupons; it could not be obtained before.
 
 **Guides.**
 The Russian and Portuguese guide texts have been updated, and the Guild Hall guide now mentions the extra weekly opening of the level 70–80 guild dungeon.

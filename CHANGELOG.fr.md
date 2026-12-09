@@ -19,7 +19,7 @@ Dans la fenêtre de combinaison, vous pouvez désormais décomposer jusqu'à 200
 Les Archmages ne laissent plus d'objets de la boutique cash ; ils laissent à la place des matériaux d'artisanat. Le Grand Archmage laisse désormais la Pit Boss Loot Box, comme les autres boss.
 
 **Coupons premium.**
-Vos 5 heures de jeu premium actif se cumulent désormais d'un jour à l'autre, jusqu'à 5 heures en réserve. Vous pouvez obtenir 1 coupon par compte et par jour, jusqu'à 3 par ordinateur. La 50 percent EXP Potion de HERO peut désormais s'obtenir avec des coupons ; elle ne pouvait pas s'obtenir auparavant.
+Vos 5 heures de jeu premium actif se cumulent désormais d'un jour à l'autre, jusqu'à 5 heures en réserve. Vous pouvez obtenir 1 coupon par compte et par jour, jusqu'à 3 par ordinateur. La 50 percent EXP Potion de HERO peut désormais s'obtenir avec 2 coupons ; elle ne pouvait pas s'obtenir auparavant.
 
 **Guides.**
 Les textes des guides en russe et en portugais ont été mis à jour, et le guide du Guild Hall mentionne désormais l'ouverture hebdomadaire supplémentaire du donjon de guilde des niveaux 70-80.
