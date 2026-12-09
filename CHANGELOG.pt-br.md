@@ -2,6 +2,28 @@
 
 # Registro de alterações
 
+## 9 de dezembro de 2026 (manhã) — atualização do servidor e do cliente
+
+Execute o launcher para obter a atualização (obrigatório).
+
+**Asas e amuleto Dark Hole: três graus.**
+As Dark Hole Wings e o Dark Hole Amulet agora existem em três graus, I, II e III. Você os aprimora por combinação com materiais Dark Hole, e cada grau é mais forte que o anterior. Usar as asas e o amuleto juntos agora concede um bônus de conjunto.
+
+**Novo visual das Dark Hole Wings.**
+As Dark Hole Wings agora são grandes asas negras de penas que se movem, com uma aura diferente para cada grau.
+
+**Decomposição de espólio em lote.**
+Na janela de combinação, agora você pode decompor até 200 itens de espólio do mesmo tipo de uma vez, com o mesmo número de Hammers.
+
+**Infernal Tower: espólio dos Archmages reformulado.**
+Os Archmages não deixam mais itens da loja cash; em vez disso, deixam materiais de criação. O Grand Archmage agora deixa a Pit Boss Loot Box, como os outros chefes.
+
+**Cupons premium.**
+Suas 5 horas de jogo premium ativo agora se acumulam de um dia para o outro, com até 5 horas guardadas. Você pode obter 1 cupom por conta por dia, até 3 por computador. A 50 percent EXP Potion do HERO agora pode ser obtida com cupons; antes não podia ser obtida.
+
+**Guias.**
+Os textos dos guias em russo e em português foram atualizados, e o guia do Guild Hall agora menciona a abertura semanal extra da masmorra de guilda dos níveis 70–80.
+
 ## 8 de dezembro de 2026 (noite) — atualização do servidor e do cliente
 
 Execute o launcher para obter a atualização (obrigatório).

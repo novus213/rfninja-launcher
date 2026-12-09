@@ -2,6 +2,28 @@
 
 # Changelog
 
+## 9 December 2026 (morning) — server and client update
+
+Run the launcher to get the update (required).
+
+**Dark Hole Wings and Amulet: three tiers.**
+The Dark Hole Wings and the Dark Hole Amulet now come in three tiers, I, II and III. You upgrade them through combination with Dark Hole materials, and each tier is stronger than the last. Wearing the Wings and the Amulet together now grants a set bonus.
+
+**New look for the Dark Hole Wings.**
+The Dark Hole Wings are now large, moving black feathered wings, with a different aura for each tier.
+
+**Booty Decomposition by batch.**
+In the combination window, you can now decompose up to 200 booty items of the same type at once, using the same number of Hammers.
+
+**Infernal Tower: Archmage loot reworked.**
+The Archmages no longer drop cash items; crafting materials drop instead. The Grand Archmage now drops the Pit Boss Loot Box, like the other bosses.
+
+**Premium coupons.**
+Your 5 hours of active premium play now add up across days, with up to 5 hours banked. You can get 1 coupon per account per day, up to 3 per computer. The 50 percent EXP Potion at HERO can now be obtained with coupons; it could not be obtained before.
+
+**Guides.**
+The Russian and Portuguese guide texts have been updated, and the Guild Hall guide now mentions the extra weekly opening of the level 70–80 guild dungeon.
+
 ## 8 December 2026 (night) — server and client update
 
 Run the launcher to get the update (required).
