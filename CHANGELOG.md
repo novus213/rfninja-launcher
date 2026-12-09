@@ -2,6 +2,22 @@
 
 # Changelog
 
+## 9 December 2026 (evening) — server and client update
+
+Run the launcher to get the update (required).
+
+**Dark Hole Lv80 armor set.**
+A new black bladed armor in 3 tiers, I, II and III, each with its own look and a darker talic glow. The Dark Hole Overlord now drops ultra rare armor parts: combine one of each at HERO and choose the piece you want. You upgrade the tiers through combination with Dark Hole materials (tip: upgrade the tier before adding talics). Wearing several pieces grants a set bonus.
+
+**Dark Hole Gateway Key can be crafted.**
+The Dark Hole Gateway Key can now also be crafted at HERO. The limit stays the same: 1 key per account per week, bought or crafted.
+
+**Talic glow effects restored (client update, around 15:00).**
+Talic glow effects were missing on many weapons and armor. They are back, without any server downtime.
+
+**Item upgrade announcements.**
+Item upgrade announcements now start at +6.
+
 ## 9 December 2026 (morning) — server and client update
 
 Run the launcher to get the update (required).

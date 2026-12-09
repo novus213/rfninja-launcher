@@ -2,6 +2,22 @@
 
 # Journal des modifications
 
+## 9 décembre 2026 (soir) — mise à jour serveur et client
+
+Lancez le lanceur pour récupérer la mise à jour (obligatoire).
+
+**Panoplie d'armure Dark Hole Lv80.**
+Une nouvelle armure noire à lames en 3 rangs, I, II et III, chacun avec sa propre apparence et un éclat de talics plus sombre. Le Dark Hole Overlord laisse désormais des pièces d'armure ultra rares : combinez-en une de chaque à HERO et choisissez la pièce que vous voulez. On améliore les rangs par combinaison avec des matériaux Dark Hole (conseil : améliorez le rang avant d'ajouter des talics). Porter plusieurs pièces donne un bonus de panoplie.
+
+**La Dark Hole Gateway Key peut se fabriquer.**
+La Dark Hole Gateway Key peut désormais aussi se fabriquer à HERO. La limite ne change pas : 1 clef par compte et par semaine, achetée ou fabriquée.
+
+**Éclats de talics rétablis (mise à jour du client, vers 15:00).**
+Les éclats de talics manquaient sur de nombreuses armes et armures. Ils sont de retour, sans coupure du serveur.
+
+**Annonces d'amélioration d'objets.**
+Les annonces d'amélioration d'objets commencent désormais à +6.
+
 ## 9 décembre 2026 (matin) — mise à jour serveur et client
 
 Lancez le lanceur pour récupérer la mise à jour (obligatoire).

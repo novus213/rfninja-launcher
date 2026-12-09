@@ -2,6 +2,22 @@
 
 # Registro de alterações
 
+## 9 de dezembro de 2026 (noite) — atualização do servidor e do cliente
+
+Execute o launcher para obter a atualização (obrigatório).
+
+**Conjunto de armadura Dark Hole Lv80.**
+Uma nova armadura negra com lâminas em 3 graus, I, II e III, cada um com seu próprio visual e um brilho de talics mais escuro. O Dark Hole Overlord agora deixa partes de armadura ultra raras: combine uma de cada no HERO e escolha a peça que quiser. Você aprimora os graus por combinação com materiais Dark Hole (dica: aprimore o grau antes de adicionar talics). Usar várias peças concede um bônus de conjunto.
+
+**A Dark Hole Gateway Key pode ser criada.**
+A Dark Hole Gateway Key agora também pode ser criada no HERO. O limite não muda: 1 chave por conta por semana, comprada ou criada.
+
+**Brilho dos talics restaurado (atualização do cliente, por volta das 15:00).**
+O brilho dos talics estava faltando em muitas armas e armaduras. Ele voltou, sem parada do servidor.
+
+**Anúncios de aprimoramento de itens.**
+Os anúncios de aprimoramento de itens agora começam em +6.
+
 ## 9 de dezembro de 2026 (manhã) — atualização do servidor e do cliente
 
 Execute o launcher para obter a atualização (obrigatório).
