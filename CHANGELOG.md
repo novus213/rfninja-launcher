@@ -2,6 +2,19 @@
 
 # Changelog
 
+## 10 December 2026 (midday) — server and client update
+
+Run the launcher to get the update (required).
+
+**New look for Baalzebub [Rare D] weapons.**
+The two Baalzebub [Rare D] weapons of each type looked identical. One weapon of each pair now has its own brand new look.
+
+**Baalzebub [Rare D] weapons in combinations.**
+Baalzebub [Rare D] weapons are now accepted in the same combination recipes as their [Type D] counterparts (slot extensions, talics and more). The weapon keeps its look.
+
+**Security and stability.**
+Anti-cheat detection and client stability have been improved.
+
 ## 9 December 2026 (evening) — server and client update
 
 Run the launcher to get the update (required).

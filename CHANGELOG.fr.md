@@ -2,6 +2,19 @@
 
 # Journal des modifications
 
+## 10 décembre 2026 (midi) — mise à jour serveur et client
+
+Lancez le lanceur pour récupérer la mise à jour (obligatoire).
+
+**Nouvelle apparence pour les armes Baalzebub [Rare D].**
+Les deux armes Baalzebub [Rare D] de chaque type se ressemblaient à l'identique. Une arme de chaque paire a désormais sa propre apparence, toute neuve.
+
+**Les armes Baalzebub [Rare D] en combinaison.**
+Les armes Baalzebub [Rare D] sont désormais acceptées dans les mêmes recettes de combinaison que leurs équivalentes [Type D] (extension d'emplacements, talics, etc.). L'arme garde son apparence.
+
+**Sécurité et stabilité.**
+La détection anti-triche et la stabilité du client ont été améliorées.
+
 ## 9 décembre 2026 (soir) — mise à jour serveur et client
 
 Lancez le lanceur pour récupérer la mise à jour (obligatoire).
