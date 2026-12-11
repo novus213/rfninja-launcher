@@ -2,6 +2,16 @@
 
 # Registro de alterações
 
+## 11 de dezembro de 2026 (meio-dia) — atualização do servidor e do cliente
+
+Execute o launcher para obter a atualização (obrigatório).
+
+**Preço da Protect Stone.**
+A Protect Stone vendida pelo mercador de ferramentas ficou mais cara. Compras grandes agora precisam ser divididas em várias menores.
+
+**Contrato: meta semanal da raça.**
+A partir da semana de 14 de dezembro, atingir a meta semanal da raça dá joias de aprimoramento de nível 4 em vez de Protect Stones. Continua sendo pago uma única vez por computador.
+
 ## 10 de dezembro de 2026 (meio-dia) — atualização do servidor e do cliente
 
 Execute o launcher para obter a atualização (obrigatório).

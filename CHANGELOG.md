@@ -2,6 +2,16 @@
 
 # Changelog
 
+## 11 December 2026 (midday) — server and client update
+
+Run the launcher to get the update (required).
+
+**Protect Stone price.**
+The Protect Stone sold by the Tool merchant costs more. Large purchases must now be split into several smaller ones.
+
+**Contract: weekly race goal.**
+From the week of 14 December, reaching the weekly race goal gives tier-4 upgrade jewels instead of Protect Stones. It is still paid once per computer.
+
 ## 10 December 2026 (midday) — server and client update
 
 Run the launcher to get the update (required).

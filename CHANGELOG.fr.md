@@ -2,6 +2,16 @@
 
 # Journal des modifications
 
+## 11 décembre 2026 (midi) — mise à jour serveur et client
+
+Lancez le lanceur pour récupérer la mise à jour (obligatoire).
+
+**Prix de la Protect Stone.**
+La Protect Stone vendue par le marchand d'outils coûte plus cher. Les gros achats doivent désormais être faits en plusieurs fois.
+
+**Contrat : objectif hebdomadaire de race.**
+À partir de la semaine du 14 décembre, atteindre l'objectif hebdomadaire de race donne des joyaux d'amélioration de niveau 4 au lieu de Protect Stones. Il reste versé une seule fois par ordinateur.
+
 ## 10 décembre 2026 (midi) — mise à jour serveur et client
 
 Lancez le lanceur pour récupérer la mise à jour (obligatoire).
