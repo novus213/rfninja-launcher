@@ -2,6 +2,31 @@
 
 # Changelog
 
+## 12 December 2026 (afternoon) — server and client update
+
+Run the launcher to get the update (required).
+
+**Level 75+ contracts.**
+A new contract window, opened from a new floating button next to the other two (or with %contract). It shows your kills this week, the four tiers and their rewards, your race goal and the best hunters of your race.
+
+**Guild dungeon.**
+The boss now appears once enough of the waves have been cleared, and the number of monsters alive at once is capped. If your whole group gets disconnected, the key and the opening are refunded (once per guild per week).
+
+**Guild vault.**
+Identical stackable items now stack together and the vault is sorted. You can view its contents from anywhere; taking items out still requires being in the Guild Hall.
+
+**Barrier / Force Freezing.**
+They now protect you from all damage while active, monsters included, as their description says.
+
+**Protect Stone.**
+It can no longer be sold to NPC shops.
+
+**Codex.**
+Time-limited bonuses now end on time.
+
+**Security and fixes.**
+Security improvements and various fixes.
+
 ## 11 December 2026 (midday) — server and client update
 
 Run the launcher to get the update (required).

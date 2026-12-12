@@ -2,6 +2,31 @@
 
 # Registro de alterações
 
+## 12 de dezembro de 2026 (tarde) — atualização do servidor e do cliente
+
+Execute o launcher para obter a atualização (obrigatório).
+
+**Contratos nível 75+.**
+Uma nova janela de contrato, aberta por um novo botão flutuante ao lado dos outros dois (ou com %contract). Ela mostra suas mortes da semana, os quatro níveis e suas recompensas, a meta da sua raça e os melhores caçadores da sua raça.
+
+**Masmorra de guilda.**
+O chefe agora aparece quando ondas suficientes foram eliminadas, e o número de monstros vivos ao mesmo tempo é limitado. Se todo o seu grupo for desconectado, a chave e a abertura são devolvidas (uma vez por guilda por semana).
+
+**Cofre da guilda.**
+Itens empilháveis idênticos agora se empilham e o cofre é ordenado. Você pode ver o conteúdo de qualquer lugar; retirar itens ainda exige estar no Guild Hall.
+
+**Barrier / Force Freezing.**
+Agora protegem você de todo dano enquanto estão ativas, inclusive de monstros, como diz a descrição.
+
+**Protect Stone.**
+Não pode mais ser vendida a mercadores NPC.
+
+**Codex.**
+Os bônus por tempo limitado agora terminam na hora certa.
+
+**Segurança e correções.**
+Melhorias de segurança e correções diversas.
+
 ## 11 de dezembro de 2026 (meio-dia) — atualização do servidor e do cliente
 
 Execute o launcher para obter a atualização (obrigatório).

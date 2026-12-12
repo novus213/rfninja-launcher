@@ -2,6 +2,31 @@
 
 # Journal des modifications
 
+## 12 décembre 2026 (après-midi) — mise à jour serveur et client
+
+Lancez le lanceur pour récupérer la mise à jour (obligatoire).
+
+**Contrats niveau 75+.**
+Une nouvelle fenêtre de contrat, ouverte par un nouveau bouton flottant à côté des deux autres (ou par %contract). Elle montre vos victimes de la semaine, les quatre paliers et leurs récompenses, l'objectif de votre race et les meilleurs chasseurs de votre race.
+
+**Donjon de guilde.**
+Le boss apparaît désormais une fois qu'assez de vagues ont été nettoyées, et le nombre de monstres vivants en même temps est plafonné. Si tout votre groupe est déconnecté, la clé et l'ouverture sont rendues (une fois par guilde et par semaine).
+
+**Coffre de guilde.**
+Les objets empilables identiques s'empilent désormais et le coffre est trié. Vous pouvez consulter son contenu de n'importe où ; retirer un objet demande toujours d'être dans le Guild Hall.
+
+**Barrier / Force Freezing.**
+Elles vous protègent désormais de tous les dégâts tant qu'elles sont actives, monstres compris, comme le dit leur description.
+
+**Protect Stone.**
+Elle ne peut plus être vendue aux marchands PNJ.
+
+**Codex.**
+Les bonus à durée limitée se terminent désormais à l'heure.
+
+**Sécurité et correctifs.**
+Améliorations de sécurité et correctifs divers.
+
 ## 11 décembre 2026 (midi) — mise à jour serveur et client
 
 Lancez le lanceur pour récupérer la mise à jour (obligatoire).
