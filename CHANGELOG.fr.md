@@ -2,6 +2,13 @@
 
 # Journal des modifications
 
+## 12 décembre 2026 (soir) — mise à jour du client
+
+Lancez le lanceur pour récupérer la mise à jour.
+
+**Descriptions des compétences.**
+Descriptions de compétences corrigées dans plusieurs langues.
+
 ## 12 décembre 2026 (après-midi) — mise à jour serveur et client
 
 Lancez le lanceur pour récupérer la mise à jour (obligatoire).

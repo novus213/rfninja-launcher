@@ -2,6 +2,13 @@
 
 # Changelog
 
+## 12 December 2026 (evening) — client update
+
+Run the launcher to get the update.
+
+**Skill descriptions.**
+Skill descriptions corrected in several languages.
+
 ## 12 December 2026 (afternoon) — server and client update
 
 Run the launcher to get the update (required).

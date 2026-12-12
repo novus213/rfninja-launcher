@@ -2,6 +2,13 @@
 
 # Registro de alterações
 
+## 12 de dezembro de 2026 (noite) — atualização do cliente
+
+Execute o launcher para obter a atualização.
+
+**Descrições de habilidades.**
+Descrições de habilidades corrigidas em vários idiomas.
+
 ## 12 de dezembro de 2026 (tarde) — atualização do servidor e do cliente
 
 Execute o launcher para obter a atualização (obrigatório).
