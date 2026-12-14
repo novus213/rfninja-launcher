@@ -2,6 +2,25 @@
 
 # Journal des modifications
 
+## 14 décembre 2026 — mise à jour serveur et client
+
+Lancez le lanceur pour récupérer la mise à jour (obligatoire).
+
+**Donjon de guilde (Avant-poste 70+).**
+Le donjon est plus difficile : les vagues doivent désormais être nettoyées et s'accumulent si vous prenez du retard, le boss punit les groupes qui reposent sur un seul gros frappeur, et les monstres sont plus résistants. Un nouveau Palier IV est disponible pour les guildes les plus fortes : guilde de niveau 4 ou plus, ouvert par un chef de niveau 78 ou plus. Choisissez-le dans la fenêtre du donjon de guilde (le bouton de palier monte désormais jusqu'à IV) ou tapez %donjon tier 4. Si les conditions ne sont pas remplies, le donjon s'ouvre au Palier III.
+
+**Dark Hole 75-80.**
+Le vrai boss final apparaît désormais et peut être combattu. Le donjon est plus difficile, le boss arrive avec des sbires, et les chances sur ses objets rares ont été améliorées.
+
+**Pit Boss Dagnue et Big Flem.**
+Ils sont plus forts : beaucoup plus de points de vie, la part des dégâts de chaque joueur est plafonnée pour qu'un seul joueur ne puisse plus porter le combat, et ils entrent en rage si le combat s'éternise.
+
+**Améliorateurs Stable Favor.**
+Les versions Shirt / Pants / Gloves / Shoes fonctionnaient exactement comme la version universelle. Chacune peut désormais être échangée 1 contre 1 contre la version universelle par combinaison, et les monstres ne lâchent plus que la version universelle. Les recettes Bellato « Shirt 5~7 » ont aussi été corrigées : elles fonctionnent désormais sur toutes les pièces d'armure.
+
+**Traductions.**
+Textes russes et portugais nouveaux et corrigés dans les fenêtres de la salle de guilde.
+
 ## 12 décembre 2026 (soir) — mise à jour du client
 
 Lancez le lanceur pour récupérer la mise à jour.

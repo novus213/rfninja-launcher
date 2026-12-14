@@ -2,6 +2,25 @@
 
 # Registro de alterações
 
+## 14 de dezembro de 2026 — atualização do servidor e do cliente
+
+Execute o launcher para obter a atualização (obrigatório).
+
+**Dungeon de guilda (Posto Avançado 70+).**
+A dungeon ficou mais difícil: as ondas agora precisam ser eliminadas e se acumulam se você ficar para trás, o chefe pune grupos que dependem de um único jogador forte, e os monstros estão mais resistentes. Um novo Nível IV está disponível para as guildas mais fortes: guilda de nível 4 ou mais, aberta por um líder de nível 78 ou mais. Escolha-o na janela da dungeon de guilda (o botão de nível agora vai até IV) ou digite %donjon tier 4. Se os requisitos não forem atendidos, a dungeon abre no Nível III.
+
+**Dark Hole 75-80.**
+O verdadeiro chefe final agora aparece e pode ser enfrentado. A dungeon ficou mais difícil, o chefe vem com lacaios, e as chances dos seus itens raros foram melhoradas.
+
+**Pit Bosses Dagnue e Big Flem.**
+Estão mais fortes: muito mais vida, a parte do dano de cada jogador é limitada para que um único jogador não consiga mais carregar a luta sozinho, e eles entram em fúria se a luta se prolongar.
+
+**Melhoradores Stable Favor.**
+As versões Shirt / Pants / Gloves / Shoes funcionavam exatamente como a versão universal. Agora cada uma pode ser trocada 1 por 1 pela versão universal por combinação, e os monstros agora dropam apenas a versão universal. As receitas Bellato "Shirt 5~7" também foram corrigidas: agora funcionam em todas as partes de armadura.
+
+**Traduções.**
+Textos em russo e português novos e corrigidos nas janelas do salão da guilda.
+
 ## 12 de dezembro de 2026 (noite) — atualização do cliente
 
 Execute o launcher para obter a atualização.
