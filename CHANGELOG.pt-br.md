@@ -12,14 +12,16 @@ A dungeon ficou mais difícil: as ondas agora precisam ser eliminadas e se acumu
 **Dark Hole 75-80.**
 O verdadeiro chefe final agora aparece e pode ser enfrentado. A dungeon ficou mais difícil, o chefe vem com lacaios, e as chances dos seus itens raros foram melhoradas.
 
-**Pit Bosses Dagnue e Big Flem.**
-Estão mais fortes: muito mais vida, a parte do dano de cada jogador é limitada para que um único jogador não consiga mais carregar a luta sozinho, e eles entram em fúria se a luta se prolongar.
+**Battle Dungeons dos Pit Boss (Dagnue e Big Flem).**
+Apenas os chefes dentro dessas Battle Dungeons estão mais fortes; os do mundo aberto não mudam. Eles têm muito mais vida, a parte do dano de cada jogador é limitada para que um único jogador não consiga mais carregar a luta sozinho, e eles entram em fúria se a luta se prolongar.
 
 **Melhoradores Stable Favor.**
-As versões Shirt / Pants / Gloves / Shoes funcionavam exatamente como a versão universal. Agora cada uma pode ser trocada 1 por 1 pela versão universal por combinação, e os monstros agora dropam apenas a versão universal. As receitas Bellato "Shirt 5~7" também foram corrigidas: agora funcionam em todas as partes de armadura.
+As versões Shirt / Pants / Gloves / Shoes funcionavam exatamente como a versão universal. Agora cada uma pode ser trocada 1 por 1 pela versão universal: coloque-a sozinha na janela de combinação (a mesma usada para reciclar melhoradores em cristais), e os monstros agora dropam apenas a versão universal. As receitas Bellato "Shirt 5~7" também foram corrigidas: agora funcionam em todas as partes de armadura.
 
 **Traduções.**
 Textos em russo e português novos e corrigidos nas janelas do salão da guilda.
+
+**Melhorias de segurança.**
 
 ## 12 de dezembro de 2026 (noite) — atualização do cliente
 

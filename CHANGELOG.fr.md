@@ -12,14 +12,16 @@ Le donjon est plus difficile : les vagues doivent désormais être nettoyées et
 **Dark Hole 75-80.**
 Le vrai boss final apparaît désormais et peut être combattu. Le donjon est plus difficile, le boss arrive avec des sbires, et les chances sur ses objets rares ont été améliorées.
 
-**Pit Boss Dagnue et Big Flem.**
-Ils sont plus forts : beaucoup plus de points de vie, la part des dégâts de chaque joueur est plafonnée pour qu'un seul joueur ne puisse plus porter le combat, et ils entrent en rage si le combat s'éternise.
+**Battle Dungeons des Pit Boss (Dagnue et Big Flem).**
+Seuls les boss de ces Battle Dungeons sont plus forts ; ceux du monde ouvert ne changent pas. Ils ont beaucoup plus de points de vie, la part des dégâts de chaque joueur est plafonnée pour qu'un seul joueur ne puisse plus porter le combat, et ils entrent en rage si le combat s'éternise.
 
 **Améliorateurs Stable Favor.**
-Les versions Shirt / Pants / Gloves / Shoes fonctionnaient exactement comme la version universelle. Chacune peut désormais être échangée 1 contre 1 contre la version universelle par combinaison, et les monstres ne lâchent plus que la version universelle. Les recettes Bellato « Shirt 5~7 » ont aussi été corrigées : elles fonctionnent désormais sur toutes les pièces d'armure.
+Les versions Shirt / Pants / Gloves / Shoes fonctionnaient exactement comme la version universelle. Chacune peut désormais être échangée 1 contre 1 contre la version universelle : posez-la seule dans la fenêtre de combinaison (la même que pour recycler les améliorateurs en cristaux), et les monstres ne lâchent plus que la version universelle. Les recettes Bellato « Shirt 5~7 » ont aussi été corrigées : elles fonctionnent désormais sur toutes les pièces d'armure.
 
 **Traductions.**
 Textes russes et portugais nouveaux et corrigés dans les fenêtres de la salle de guilde.
+
+**Améliorations de sécurité.**
 
 ## 12 décembre 2026 (soir) — mise à jour du client
 

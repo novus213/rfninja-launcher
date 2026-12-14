@@ -12,14 +12,16 @@ The dungeon is harder: the waves now have to be cleared and they pile up if you 
 **Dark Hole 75-80.**
 The real final boss now appears and can be fought. The dungeon is tougher, the boss comes with minions, and the chances on its rare items have been improved.
 
-**Pit Bosses Dagnue and Big Flem.**
-They are stronger: much more health, each player's share of the damage is capped so one player can no longer carry the fight alone, and they enrage if the fight drags on.
+**Pit Boss Battle Dungeons (Dagnue and Big Flem).**
+Only the bosses inside these Battle Dungeons are stronger; the open-world ones are unchanged. They have much more health, each player's share of the damage is capped so one player can no longer carry the fight alone, and they enrage if the fight drags on.
 
 **Stable Favor upgraders.**
-The Shirt / Pants / Gloves / Shoes versions worked exactly like the universal version. Each of them can now be exchanged 1:1 for the universal version through combination, and monsters now drop only the universal version. The Bellato "Shirt 5~7" recipes were also fixed: they now work on every armor part.
+The Shirt / Pants / Gloves / Shoes versions worked exactly like the universal version. Each of them can now be exchanged 1:1 for the universal version: put it alone in the combination window (the same one used to recycle upgraders into crystals), and monsters now drop only the universal version. The Bellato "Shirt 5~7" recipes were also fixed: they now work on every armor part.
 
 **Translations.**
 New and corrected Russian and Portuguese texts in the guild hall windows.
+
+**Security improvements.**
 
 ## 12 December 2026 (evening) — client update
 
