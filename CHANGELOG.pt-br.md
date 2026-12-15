@@ -2,6 +2,22 @@
 
 # Registro de alterações
 
+## 15 de dezembro de 2026 — atualização do servidor e do cliente
+
+Execute o launcher para receber a atualização (obrigatório).
+
+**Holiday Event (Natal) aberto.**
+O mapa do evento de Natal está aberto até 15 de janeiro para personagens de nível 50 a 75, como nos servidores oficiais. Os chefes do evento derrubam gorros de Papai Noel; troque 20 gorros com o NPC Hero (Santa's Gift) por uma caixa de recompensa.
+
+**Cofre da guilda.**
+Depósitos e retiradas estão mais seguros: se um salvamento falhar ou o servidor reiniciar durante uma movimentação, os itens são resolvidos automaticamente em vez de serem perdidos ou duplicados. Você também pode digitar o nome de um item na busca do cofre para filtrar a aba atual.
+
+**Chaves de masmorra.**
+Todas as chaves de masmorra agora podem ser vendidas a NPCs (por 0), então uma chave que você não pode usar não bloqueia mais a sua bolsa. Os nomes das chaves também foram corrigidos em todos os idiomas.
+
+**Codex.**
+Alguns itens permanentes eram recusados por engano pela coleção como "itens com tempo". Agora são aceitos; um item com tempo continua sendo recusado, com uma mensagem clara.
+
 ## 14 de dezembro de 2026 — atualização do servidor e do cliente
 
 Execute o launcher para obter a atualização (obrigatório).

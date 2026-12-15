@@ -2,6 +2,22 @@
 
 # Changelog
 
+## 15 December 2026 — server and client update
+
+Run the launcher to get the update (required).
+
+**Holiday Event (Christmas) is open.**
+The Christmas event map is open until 15 January for characters of level 50 to 75, like on the official servers. Event bosses drop Santa hats; trade 20 hats at the Hero NPC (Santa's Gift) for a reward box.
+
+**Guild vault.**
+Deposits and withdrawals are safer: if a save fails or the server restarts during a move, the items are resolved automatically instead of being lost or duplicated. You can also type an item name in the vault search box to filter the current tab.
+
+**Dungeon keys.**
+Every dungeon key can now be sold to NPCs (for 0), so a key you can't use no longer blocks your bag. Key names were also corrected in every language.
+
+**Codex.**
+Some permanent items were wrongly refused by the collection as "time-limited". They are now accepted; a time-limited item still is refused, with a clear message.
+
 ## 14 December 2026 — server and client update
 
 Run the launcher to get the update (required).

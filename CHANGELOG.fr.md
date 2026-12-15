@@ -2,6 +2,22 @@
 
 # Journal des modifications
 
+## 15 décembre 2026 — mise à jour serveur et client
+
+Lancez le lanceur pour recevoir la mise à jour (obligatoire).
+
+**Holiday Event (Noël) ouvert.**
+La carte de l'événement de Noël est ouverte jusqu'au 15 janvier pour les personnages de niveau 50 à 75, comme sur les serveurs officiels. Les boss de l'événement laissent tomber des bonnets de Noël ; échangez 20 bonnets auprès du PNJ Hero (Santa's Gift) contre une boîte de récompense.
+
+**Coffre de guilde.**
+Les dépôts et retraits sont plus sûrs : si une sauvegarde échoue ou si le serveur redémarre pendant un mouvement, les objets sont résolus automatiquement au lieu d'être perdus ou dupliqués. Vous pouvez aussi taper le nom d'un objet dans la recherche du coffre pour filtrer l'onglet affiché.
+
+**Clés de donjon.**
+Toutes les clés de donjon peuvent maintenant être vendues aux PNJ (pour 0) : une clé inutilisable ne bloque plus votre sac. Les noms des clés ont aussi été corrigés dans toutes les langues.
+
+**Codex.**
+Certains objets permanents étaient refusés à tort par la collection comme « objets à durée ». Ils sont maintenant acceptés ; un objet à durée reste refusé, avec un message clair.
+
 ## 14 décembre 2026 — mise à jour serveur et client
 
 Lancez le lanceur pour récupérer la mise à jour (obligatoire).
