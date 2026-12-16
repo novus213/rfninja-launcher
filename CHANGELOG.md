@@ -2,6 +2,22 @@
 
 # Changelog
 
+## 16 December 2026 — server and client update
+
+Run the launcher to get the update (required).
+
+**Upgrade success rates aligned with the official servers.**
+Talic upgrade chances are now higher on every item, including the +7 step. On Rare M gear, a failed upgrade can now destroy the item more often, as on the official servers.
+
+**Codex.**
+The collection bonus list now scrolls instead of going off the window. Time-limited items now show a clear message when they can't be added.
+
+**Prototype Masks.**
+Upgrade a 30-day Prototype Mask to 5 Favor (or 5 Wisdom) talics and combine it at the Hero NPC to get the permanent mask of your race. Descriptions now say Favor instead of Grace, and the recipes are listed in the Assembly window.
+
+**Event items.**
+An event that was opened by mistake during the beta has been closed. Items players already have stay in their inventories.
+
 ## 15 December 2026 — server and client update
 
 Run the launcher to get the update (required).

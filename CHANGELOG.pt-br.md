@@ -2,6 +2,22 @@
 
 # Registro de alterações
 
+## 16 de dezembro de 2026 — atualização do servidor e do cliente
+
+Execute o launcher para receber a atualização (obrigatório).
+
+**Chances de aprimoramento alinhadas com os servidores oficiais.**
+As chances de aprimoramento com tálicas agora são maiores em todos os itens, incluindo o nível +7. Em equipamentos Rare M, uma falha agora pode destruir o item com mais frequência, como nos servidores oficiais.
+
+**Codex.**
+A lista de bônus de coleção agora rola em vez de sair da janela. Itens com tempo agora mostram uma mensagem clara quando não podem ser adicionados.
+
+**Máscaras Protótipo.**
+Aprimore uma Prototype Mask de 30 dias até 5 tálicas de Generosidade (ou 5 de Sabedoria) e combine-a com o NPC Hero para obter a máscara permanente da sua raça. As descrições agora dizem Generosidade em vez de Encanto, e as receitas aparecem na janela Assembly.
+
+**Itens de evento.**
+Um evento aberto por engano durante a beta foi encerrado. Os itens que os jogadores já possuem permanecem nos inventários.
+
 ## 15 de dezembro de 2026 — atualização do servidor e do cliente
 
 Execute o launcher para receber a atualização (obrigatório).

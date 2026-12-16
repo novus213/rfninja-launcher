@@ -2,6 +2,22 @@
 
 # Journal des modifications
 
+## 16 décembre 2026 — mise à jour serveur et client
+
+Lancez le lanceur pour recevoir la mise à jour (obligatoire).
+
+**Taux d'amélioration alignés sur les serveurs officiels.**
+Les chances d'amélioration aux talics sont plus élevées sur tous les objets, palier +7 compris. Sur l'équipement Rare M, un échec peut désormais détruire l'objet plus souvent, comme sur les serveurs officiels.
+
+**Codex.**
+La liste des bonus de collection défile maintenant au lieu de sortir de la fenêtre. Les objets à durée affichent un message clair quand ils ne peuvent pas être ajoutés.
+
+**Masques prototype.**
+Montez un Prototype Mask 30 jours à 5 talics Favor (ou 5 Wisdom), puis combinez-le auprès du PNJ Hero pour obtenir le masque permanent de votre race. Les descriptions indiquent désormais Favor au lieu de Grace, et les recettes figurent dans la fenêtre Assembly.
+
+**Objets d'événement.**
+Un événement ouvert par erreur pendant la bêta a été fermé. Les objets déjà obtenus restent dans les inventaires.
+
 ## 15 décembre 2026 — mise à jour serveur et client
 
 Lancez le lanceur pour recevoir la mise à jour (obligatoire).
