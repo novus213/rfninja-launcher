@@ -12,6 +12,9 @@ The holiday collections that ask for a 30-day item can now be completed. The col
 **Holiday Event.**
 Now open to levels 50 and above (76 to 80 included).
 
+**Sirin update (evening).**
+Server and client fixes from the Sirin team. Running the launcher is required to log in.
+
 **Guild Dungeon, Tier IV.**
 The boss's damage at the end of the fight has been lowered so that Tier IV is a little more accessible. It stays a hard dungeon. This balance is being tested: tell us how your next runs go.
 

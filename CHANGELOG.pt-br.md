@@ -12,6 +12,9 @@ As coleções de Natal que pedem um item de 30 dias agora podem ser concluídas.
 **Evento de Natal.**
 Agora aberto a partir do nível 50 (níveis 76 a 80 incluídos).
 
+**Atualização Sirin (noite).**
+Correções de servidor e cliente da equipe Sirin. É obrigatório passar pelo launcher para entrar no jogo.
+
 **Masmorra de guilda, nível IV.**
 O dano do chefe no fim da luta foi reduzido para tornar o nível IV um pouco mais acessível. Continua sendo uma masmorra difícil. Este balanceamento está em teste: conte-nos como foram suas próximas tentativas.
 

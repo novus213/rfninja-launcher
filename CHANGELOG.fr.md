@@ -12,6 +12,9 @@ Les collections de Noël qui demandent un objet de 30 jours peuvent maintenant �
 **Événement de Noël.**
 Désormais ouvert à partir du niveau 50 (niveaux 76 à 80 compris).
 
+**Mise à jour Sirin (soir).**
+Correctifs serveur et client de l'équipe Sirin. Passer par le lanceur est obligatoire pour se connecter.
+
 **Donjon de guilde, palier IV.**
 Les dégâts du boss en fin de combat ont été réduits pour rendre le palier IV un peu plus accessible. Il reste un donjon difficile. Cet équilibrage est en test : dites-nous comment se passent vos prochains runs.
 
