@@ -2,7 +2,15 @@
 
 # Journal des modifications
 
-## 19 décembre 2026 — mise à jour serveur (sans maintenance)
+## 19 décembre 2026 — mise à jour serveur et client
+
+Lancez le lanceur pour recevoir la mise à jour.
+
+**Codex.**
+Les collections de Noël qui demandent un objet de 30 jours peuvent maintenant être terminées. La liste des bonus de collection défile maintenant à la molette.
+
+**Événement de Noël.**
+Désormais ouvert à partir du niveau 50 (niveaux 76 à 80 compris).
 
 **Donjon de guilde, palier IV.**
 Les dégâts du boss en fin de combat ont été réduits pour rendre le palier IV un peu plus accessible. Il reste un donjon difficile. Cet équilibrage est en test : dites-nous comment se passent vos prochains runs.

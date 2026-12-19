@@ -2,7 +2,15 @@
 
 # Changelog
 
-## 19 December 2026 — server update (no maintenance)
+## 19 December 2026 — server and client update
+
+Run the launcher to get the update.
+
+**Codex.**
+The holiday collections that ask for a 30-day item can now be completed. The collection bonus list now scrolls with the mouse wheel.
+
+**Holiday Event.**
+Now open to levels 50 and above (76 to 80 included).
 
 **Guild Dungeon, Tier IV.**
 The boss's damage at the end of the fight has been lowered so that Tier IV is a little more accessible. It stays a hard dungeon. This balance is being tested: tell us how your next runs go.

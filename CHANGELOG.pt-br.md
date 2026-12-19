@@ -2,7 +2,15 @@
 
 # Registro de alterações
 
-## 19 de dezembro de 2026 — atualização do servidor (sem manutenção)
+## 19 de dezembro de 2026 — atualização do servidor e do cliente
+
+Execute o launcher para receber a atualização.
+
+**Codex.**
+As coleções de Natal que pedem um item de 30 dias agora podem ser concluídas. A lista de bônus de coleção agora rola com a roda do mouse.
+
+**Evento de Natal.**
+Agora aberto a partir do nível 50 (níveis 76 a 80 incluídos).
 
 **Masmorra de guilda, nível IV.**
 O dano do chefe no fim da luta foi reduzido para tornar o nível IV um pouco mais acessível. Continua sendo uma masmorra difícil. Este balanceamento está em teste: conte-nos como foram suas próximas tentativas.
