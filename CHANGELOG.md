@@ -2,6 +2,17 @@
 
 # Changelog
 
+## 19 December 2026 — server update (no maintenance)
+
+**Guild Dungeon, Tier IV.**
+The boss's damage at the end of the fight has been lowered so that Tier IV is a little more accessible. It stays a hard dungeon. This balance is being tested: tell us how your next runs go.
+
+**Guild Workshop.**
+The Fierce Battle Super Strength Boost Potion can now be crafted by level 7 guilds. The regular Super Power Boost Potion can now be crafted 4 times per week instead of 3.
+
+**Workshop (since 16 December).**
+Crafted potions now stack with the ones already in your bags, and you can craft up to 10 at once (Quantity button in the window, or by chat).
+
 ## 16 December 2026 — server and client update
 
 Run the launcher to get the update (required).

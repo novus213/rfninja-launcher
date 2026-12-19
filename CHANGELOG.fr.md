@@ -2,6 +2,17 @@
 
 # Journal des modifications
 
+## 19 décembre 2026 — mise à jour serveur (sans maintenance)
+
+**Donjon de guilde, palier IV.**
+Les dégâts du boss en fin de combat ont été réduits pour rendre le palier IV un peu plus accessible. Il reste un donjon difficile. Cet équilibrage est en test : dites-nous comment se passent vos prochains runs.
+
+**Atelier de guilde.**
+La Fierce Battle Super Strength Boost Potion peut maintenant être fabriquée par les guildes de niveau 7. La Super Power Boost Potion ordinaire peut maintenant être fabriquée 4 fois par semaine au lieu de 3.
+
+**Atelier (depuis le 16 décembre).**
+Les potions fabriquées s'empilent avec celles déjà dans vos sacs, et vous pouvez en fabriquer jusqu'à 10 d'un coup (bouton Quantity dans la fenêtre, ou par le chat).
+
 ## 16 décembre 2026 — mise à jour serveur et client
 
 Lancez le lanceur pour recevoir la mise à jour (obligatoire).

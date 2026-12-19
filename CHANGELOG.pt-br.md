@@ -2,6 +2,17 @@
 
 # Registro de alterações
 
+## 19 de dezembro de 2026 — atualização do servidor (sem manutenção)
+
+**Masmorra de guilda, nível IV.**
+O dano do chefe no fim da luta foi reduzido para tornar o nível IV um pouco mais acessível. Continua sendo uma masmorra difícil. Este balanceamento está em teste: conte-nos como foram suas próximas tentativas.
+
+**Oficina de guilda.**
+A Fierce Battle Super Strength Boost Potion agora pode ser fabricada por guildas de nível 7. A Super Power Boost Potion comum agora pode ser fabricada 4 vezes por semana em vez de 3.
+
+**Oficina (desde 16 de dezembro).**
+As poções fabricadas agora se empilham com as que já estão nas bolsas, e você pode fabricar até 10 de uma vez (botão Quantity na janela, ou pelo chat).
+
 ## 16 de dezembro de 2026 — atualização do servidor e do cliente
 
 Execute o launcher para receber a atualização (obrigatório).
